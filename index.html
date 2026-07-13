@@ -16,6 +16,7 @@
 <main id="app" class="app hidden">
   <nav class="tabs">
     <button class="tab-btn active" data-tab="practice">刷題</button>
+    <button class="tab-btn" data-tab="browse">選題</button>
     <button class="tab-btn" data-tab="review">複習卡片</button>
   </nav>
 
@@ -26,6 +27,9 @@
       <option value="part1">Part 1</option>
       <option value="part2">Part 2（提示卡）</option>
       <option value="part3">Part 3</option>
+    </select>
+    <select id="topicFilter">
+      <option value="all">全部主題</option>
     </select>
     <input id="searchBox" type="search" placeholder="搜尋題目或答案…" class="hidden" />
   </section>
@@ -43,6 +47,17 @@
   <section id="reviewView" class="view hidden">
     <div id="reviewGrid" class="review-grid"></div>
     <p id="reviewEmpty" class="empty-hint hidden">還沒有已作答的題目，去「刷題」練習並儲存答案吧！</p>
+  </section>
+
+  <section id="browseView" class="view hidden">
+    <div class="browse-group">
+      <h2 class="browse-group-title">Part 1</h2>
+      <div id="browsePart1List" class="browse-list"></div>
+    </div>
+    <div class="browse-group">
+      <h2 class="browse-group-title">Part 2 &amp; 3</h2>
+      <div id="browsePart23List" class="browse-list"></div>
+    </div>
   </section>
 </main>
 

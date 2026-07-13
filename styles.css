@@ -1,26 +1,56 @@
 :root {
-  --bg: #f5f6f8;
+  --bg: #f2f2fb;
+  --bg-grad-a: #eef1ff;
+  --bg-grad-b: #fdf2f8;
   --card-bg: #ffffff;
-  --text: #1c1e21;
-  --text-muted: #6b7280;
-  --border: #e2e4e9;
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --tag-part1: #2563eb;
-  --tag-part2: #7c3aed;
-  --tag-part3: #059669;
-  --radius: 12px;
+  --text: #1c1e29;
+  --text-muted: #6b6f85;
+  --border: #e6e4f5;
+
+  --accent: #6d5bf5;
+  --accent-2: #a855f7;
+  --accent-hover: #5b47f0;
+  --accent-soft: #efeafe;
+  --warm: #f59e0b;
+  --warm-soft: #fef3e0;
+
+  --tag-part1: #3b82f6;
+  --tag-part2: #a855f7;
+  --tag-part3: #10b981;
+  --tag-region: #64748b;
+
+  --shadow-sm: 0 1px 2px rgba(30, 20, 80, 0.06), 0 1px 1px rgba(30, 20, 80, 0.04);
+  --shadow-md: 0 6px 20px rgba(60, 40, 120, 0.10), 0 2px 6px rgba(60, 40, 120, 0.06);
+  --shadow-lift: 0 10px 28px rgba(60, 40, 120, 0.16), 0 4px 10px rgba(60, 40, 120, 0.08);
+
+  --radius: 16px;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #15171c;
-    --card-bg: #1f2229;
-    --text: #f0f1f3;
-    --text-muted: #9aa0ab;
-    --border: #30333c;
-    --accent: #3b82f6;
-    --accent-hover: #60a5fa;
+    --bg: #14121f;
+    --bg-grad-a: #191530;
+    --bg-grad-b: #1c1424;
+    --card-bg: #201c30;
+    --text: #f1f0f8;
+    --text-muted: #a6a3c0;
+    --border: #35304a;
+
+    --accent: #8b7bff;
+    --accent-2: #c084fc;
+    --accent-hover: #a596ff;
+    --accent-soft: #2a2445;
+    --warm: #fbbf24;
+    --warm-soft: #3a2c14;
+
+    --tag-part1: #60a5fa;
+    --tag-part2: #c084fc;
+    --tag-part3: #34d399;
+    --tag-region: #94a0c4;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.3);
+    --shadow-lift: 0 10px 28px rgba(0, 0, 0, 0.5), 0 4px 10px rgba(0, 0, 0, 0.3);
   }
 }
 
@@ -29,9 +59,13 @@
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
-  background: var(--bg);
   color: var(--text);
   min-height: 100vh;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, var(--bg-grad-a), transparent),
+    radial-gradient(1000px 500px at 100% 0%, var(--bg-grad-b), transparent),
+    var(--bg);
+  background-attachment: fixed;
 }
 
 .hidden { display: none !important; }
@@ -40,9 +74,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 14px 16px;
-  background: var(--card-bg);
-  border-bottom: 1px solid var(--border);
+  padding: 14px 20px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  box-shadow: var(--shadow-sm);
   position: sticky;
   top: 0;
   z-index: 10;
@@ -51,6 +85,8 @@ body {
 .topbar h1 {
   font-size: 18px;
   margin: 0;
+  color: #ffffff;
+  letter-spacing: 0.01em;
 }
 
 .auth-area {
@@ -58,23 +94,29 @@ body {
   align-items: center;
   gap: 8px;
   font-size: 14px;
-  color: var(--text-muted);
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .auth-area img {
   width: 28px;
   height: 28px;
   border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.7);
 }
 
 .auth-area button {
-  background: none;
-  border: 1px solid var(--border);
-  color: var(--text);
-  padding: 6px 10px;
-  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 999px;
   cursor: pointer;
   font-size: 13px;
+  transition: background 0.15s ease;
+}
+
+.auth-area button:hover {
+  background: rgba(255, 255, 255, 0.28);
 }
 
 .signin-screen {
@@ -88,10 +130,18 @@ body {
 .signin-box {
   text-align: center;
   max-width: 360px;
+  background: var(--card-bg);
+  border-radius: var(--radius);
+  padding: 36px 28px;
+  box-shadow: var(--shadow-md);
 }
 
 .signin-box h2 {
   margin-bottom: 8px;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .signin-box p {
@@ -100,16 +150,22 @@ body {
 }
 
 .google-btn {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: white;
   border: none;
-  padding: 12px 24px;
-  border-radius: 8px;
+  padding: 12px 26px;
+  border-radius: 999px;
   font-size: 15px;
+  font-weight: 600;
   cursor: pointer;
+  box-shadow: var(--shadow-md);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.google-btn:hover { background: var(--accent-hover); }
+.google-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-lift);
+}
 
 .app {
   max-width: 720px;
@@ -122,23 +178,33 @@ body {
   display: flex;
   gap: 8px;
   margin-bottom: 16px;
+  background: var(--card-bg);
+  padding: 6px;
+  border-radius: 999px;
+  box-shadow: var(--shadow-sm);
 }
 
 .tab-btn {
   flex: 1;
   padding: 10px;
-  border: 1px solid var(--border);
-  background: var(--card-bg);
+  border: none;
+  background: transparent;
   color: var(--text-muted);
-  border-radius: 10px;
+  border-radius: 999px;
   font-size: 15px;
+  font-weight: 500;
   cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.tab-btn:hover {
+  color: var(--text);
 }
 
 .tab-btn.active {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: white;
-  border-color: var(--accent);
+  box-shadow: var(--shadow-sm);
 }
 
 .filters {
@@ -152,26 +218,47 @@ body {
 .filters input {
   flex: 1;
   min-width: 120px;
-  padding: 8px 10px;
-  border-radius: 8px;
+  padding: 9px 12px;
+  border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--card-bg);
   color: var(--text);
   font-size: 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.filters select:focus,
+.filters input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
 }
 
 .progress {
   font-size: 13px;
-  color: var(--text-muted);
-  margin-bottom: 8px;
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 12px;
   text-align: center;
+  background: var(--accent-soft);
+  border-radius: 999px;
+  padding: 6px 12px;
+  display: inline-block;
+}
+
+#practiceView .progress {
+  display: block;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .card {
   background: var(--card-bg);
   border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
   border-radius: var(--radius);
   padding: 20px;
+  box-shadow: var(--shadow-md);
 }
 
 .practice-card .badges {
@@ -183,20 +270,22 @@ body {
 
 .badge {
   display: inline-block;
-  padding: 3px 9px;
+  padding: 4px 11px;
   border-radius: 999px;
   font-size: 12px;
+  font-weight: 600;
   color: white;
+  letter-spacing: 0.01em;
 }
 
 .badge.part1 { background: var(--tag-part1); }
 .badge.part2 { background: var(--tag-part2); }
 .badge.part3 { background: var(--tag-part3); }
-.badge.region { background: var(--text-muted); }
+.badge.region { background: var(--tag-region); }
 
 .practice-card .prompt {
   font-size: 18px;
-  font-weight: 600;
+  font-weight: 700;
   margin: 8px 0 12px;
   line-height: 1.4;
 }
@@ -206,21 +295,26 @@ body {
   padding-left: 20px;
   color: var(--text-muted);
   font-size: 14px;
-  line-height: 1.7;
+  line-height: 1.8;
+}
+
+.practice-card .points li::marker {
+  color: var(--accent);
 }
 
 .practice-card .context {
   font-size: 13px;
-  color: var(--text-muted);
+  color: var(--accent-2);
   margin-bottom: 10px;
   font-style: italic;
+  font-weight: 500;
 }
 
 .practice-card textarea {
   width: 100%;
   min-height: 160px;
-  padding: 12px;
-  border-radius: 8px;
+  padding: 14px;
+  border-radius: 12px;
   border: 1px solid var(--border);
   background: var(--bg);
   color: var(--text);
@@ -228,47 +322,68 @@ body {
   line-height: 1.6;
   resize: vertical;
   font-family: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.practice-card textarea:focus {
+  outline: none;
+  border-color: var(--accent);
 }
 
 .card-actions {
   display: flex;
   align-items: center;
-  gap: 10px;
-  margin-top: 12px;
+  gap: 12px;
+  margin-top: 14px;
 }
 
 .save-btn {
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--accent), var(--accent-2));
   color: white;
   border: none;
-  padding: 10px 20px;
-  border-radius: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
   font-size: 14px;
+  font-weight: 600;
   cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
-.save-btn:hover { background: var(--accent-hover); }
+.save-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
 
 .save-status {
   font-size: 13px;
-  color: var(--text-muted);
+  color: var(--warm);
+  font-weight: 600;
 }
 
 .nav-buttons {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: 16px;
+  margin-top: 18px;
 }
 
 .nav-buttons button {
-  padding: 10px 16px;
-  border-radius: 8px;
+  padding: 10px 18px;
+  border-radius: 999px;
   border: 1px solid var(--border);
   background: var(--card-bg);
   color: var(--text);
   font-size: 14px;
+  font-weight: 500;
   cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.nav-buttons button:not(:disabled):hover {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .nav-buttons button:disabled {
@@ -279,6 +394,7 @@ body {
 #posText {
   font-size: 13px;
   color: var(--text-muted);
+  font-weight: 500;
 }
 
 .review-grid {
@@ -297,6 +413,14 @@ body {
   border-radius: var(--radius);
   padding: 16px;
   cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent);
 }
 
 .review-card .badges {
@@ -307,7 +431,7 @@ body {
 }
 
 .review-card .prompt {
-  font-weight: 600;
+  font-weight: 700;
   margin-bottom: 8px;
   line-height: 1.4;
 }
@@ -322,8 +446,80 @@ body {
   position: relative;
 }
 
+.review-card .answer::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 28px;
+  background: linear-gradient(to bottom, transparent, var(--card-bg));
+}
+
 .empty-hint {
   text-align: center;
   color: var(--text-muted);
   margin-top: 40px;
+}
+
+.browse-group {
+  margin-bottom: 24px;
+}
+
+.browse-group-title {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 700;
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.browse-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.browse-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 12px 14px;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.browse-item:hover {
+  transform: translateX(2px);
+  box-shadow: var(--shadow-md);
+}
+
+.browse-item-main {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.browse-item-title {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.browse-item-progress {
+  font-size: 12px;
+  color: var(--warm);
+  font-weight: 700;
+  white-space: nowrap;
+  background: var(--warm-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
 }
