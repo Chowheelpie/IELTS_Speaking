@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>雅思口說練習</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <h1>雅思口說練習</h1>
+  <div id="authArea" class="auth-area"></div>
+</header>
+
+<main id="app" class="app hidden">
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="practice">刷題</button>
+    <button class="tab-btn" data-tab="review">複習卡片</button>
+  </nav>
+
+  <section id="filters" class="filters">
+    <select id="regionFilter"></select>
+    <select id="kindFilter">
+      <option value="all">全部題型</option>
+      <option value="part1">Part 1</option>
+      <option value="part2">Part 2（提示卡）</option>
+      <option value="part3">Part 3</option>
+    </select>
+    <input id="searchBox" type="search" placeholder="搜尋題目或答案…" class="hidden" />
+  </section>
+
+  <section id="practiceView" class="view">
+    <div class="progress" id="progressText"></div>
+    <div id="practiceCard" class="card practice-card"></div>
+    <div class="nav-buttons">
+      <button id="prevBtn">← 上一題</button>
+      <span id="posText"></span>
+      <button id="nextBtn">下一題 →</button>
+    </div>
+  </section>
+
+  <section id="reviewView" class="view hidden">
+    <div id="reviewGrid" class="review-grid"></div>
+    <p id="reviewEmpty" class="empty-hint hidden">還沒有已作答的題目，去「刷題」練習並儲存答案吧！</p>
+  </section>
+</main>
+
+<section id="signinScreen" class="signin-screen">
+  <div class="signin-box">
+    <h2>雅思口說練習</h2>
+    <p>登入後即可在任何裝置上刷題、儲存答案並同步複習。</p>
+    <button id="googleSignInBtn" class="google-btn">使用 Google 帳號登入</button>
+  </div>
+</section>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

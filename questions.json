@@ -1,0 +1,4011 @@
+{
+  "regions": [
+    "一、大陆地区新题",
+    "二、大陆地区老题沿用",
+    "三、非大陆地区新题"
+  ],
+  "topics": [
+    {
+      "id": "cn-new-p1-01",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Music",
+      "questions": [
+        {
+          "id": "cn-new-p1-01-q1",
+          "text": "Do you prefer sad or happy music?"
+        },
+        {
+          "id": "cn-new-p1-01-q2",
+          "text": "Does happy music make you feel more excited?"
+        },
+        {
+          "id": "cn-new-p1-01-q3",
+          "text": "Have you taken any music classes?"
+        },
+        {
+          "id": "cn-new-p1-01-q4",
+          "text": "Do you listen to music while doing other things?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-02",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Teachers",
+      "questions": [
+        {
+          "id": "cn-new-p1-02-q1",
+          "text": "Do you have a favorite teacher?"
+        },
+        {
+          "id": "cn-new-p1-02-q2",
+          "text": "Do you want to be a teacher in the future?"
+        },
+        {
+          "id": "cn-new-p1-02-q3",
+          "text": "Do you have a teacher from your past that you still remember?"
+        },
+        {
+          "id": "cn-new-p1-02-q4",
+          "text": "Are you still in touch with your primary school teachers?"
+        },
+        {
+          "id": "cn-new-p1-02-q5",
+          "text": "In what way has your favourite teacher helped you?"
+        },
+        {
+          "id": "cn-new-p1-02-q6",
+          "text": "Do you like your primary school teachers more than your high school teachers?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-03",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Social media",
+      "questions": [
+        {
+          "id": "cn-new-p1-03-q1",
+          "text": "Have you ever posted anything on social media?"
+        },
+        {
+          "id": "cn-new-p1-03-q2",
+          "text": "When did you start using social media?"
+        },
+        {
+          "id": "cn-new-p1-03-q3",
+          "text": "Do you think you spend too much time on social media?"
+        },
+        {
+          "id": "cn-new-p1-03-q4",
+          "text": "Do your friends use social media?"
+        },
+        {
+          "id": "cn-new-p1-03-q5",
+          "text": "What do people often do on social media?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-04",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Tidiness",
+      "questions": [
+        {
+          "id": "cn-new-p1-04-q1",
+          "text": "Do you like to keep things tidy?"
+        },
+        {
+          "id": "cn-new-p1-04-q2",
+          "text": "Did you keep your room tidy as a child?"
+        },
+        {
+          "id": "cn-new-p1-04-q3",
+          "text": "How do you keep your work or study space tidy?"
+        },
+        {
+          "id": "cn-new-p1-04-q4",
+          "text": "Do you think that it is necessary to be tidy?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-05",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Websites",
+      "questions": [
+        {
+          "id": "cn-new-p1-05-q1",
+          "text": "What kinds of websites do you often visit?"
+        },
+        {
+          "id": "cn-new-p1-05-q2",
+          "text": "What is your favourite website?"
+        },
+        {
+          "id": "cn-new-p1-05-q3",
+          "text": "Are there any changes to the websites you often visit?"
+        },
+        {
+          "id": "cn-new-p1-05-q4",
+          "text": "What kinds of websites are popular in your country?"
+        },
+        {
+          "id": "cn-new-p1-05-q5",
+          "text": "Do you prefer getting information from websites or books?"
+        },
+        {
+          "id": "cn-new-p1-05-q6",
+          "text": "Would you like to have your own website?"
+        },
+        {
+          "id": "cn-new-p1-05-q7",
+          "text": "What have you learned from websites that help with your life or studies?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-06",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Watch",
+      "questions": [
+        {
+          "id": "cn-new-p1-06-q1",
+          "text": "Do you wear a watch?"
+        },
+        {
+          "id": "cn-new-p1-06-q2",
+          "text": "Have you ever got a watch as a gift?"
+        },
+        {
+          "id": "cn-new-p1-06-q3",
+          "text": "Why do some people wear expensive watches?"
+        },
+        {
+          "id": "cn-new-p1-06-q4",
+          "text": "Do you think it is important to wear a watch? Why?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-07",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Shopping",
+      "questions": [
+        {
+          "id": "cn-new-p1-07-q1",
+          "text": "Do you like shopping?"
+        },
+        {
+          "id": "cn-new-p1-07-q2",
+          "text": "How often do you go shopping?"
+        },
+        {
+          "id": "cn-new-p1-07-q3",
+          "text": "Do you prefer online shopping or in-store shopping?"
+        },
+        {
+          "id": "cn-new-p1-07-q4",
+          "text": "Have you ever returned anything you bought online?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-08",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Cars",
+      "questions": [
+        {
+          "id": "cn-new-p1-08-q1",
+          "text": "Did you enjoy traveling by car when you were a kid?"
+        },
+        {
+          "id": "cn-new-p1-08-q2",
+          "text": "What types of cars do you like?"
+        },
+        {
+          "id": "cn-new-p1-08-q3",
+          "text": "Do you prefer to be a driver or a passenger?"
+        },
+        {
+          "id": "cn-new-p1-08-q4",
+          "text": "What do you usually do when there is a traffic jam?"
+        },
+        {
+          "id": "cn-new-p1-08-q5",
+          "text": "Do you think car colours are important?"
+        },
+        {
+          "id": "cn-new-p1-08-q6",
+          "text": "Will you buy an expensive car in the future?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-09",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Public gardens and parks",
+      "questions": [
+        {
+          "id": "cn-new-p1-09-q1",
+          "text": "Did you like going to parks as a child?"
+        },
+        {
+          "id": "cn-new-p1-09-q2",
+          "text": "Do you still like going to parks now?"
+        },
+        {
+          "id": "cn-new-p1-09-q3",
+          "text": "Would you like to see more parks in your city?"
+        },
+        {
+          "id": "cn-new-p1-09-q4",
+          "text": "Are there any parks you want to go to in the future?"
+        },
+        {
+          "id": "cn-new-p1-09-q5",
+          "text": "Would you prefer to play in a personal garden or public garden？ How are the parks today different from those you visited as a kid?"
+        },
+        {
+          "id": "cn-new-p1-09-q6",
+          "text": "What do you like to do when visiting a park？ Would you like to play in a public garden or park？"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-10",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Science",
+      "questions": [
+        {
+          "id": "cn-new-p1-10-q1",
+          "text": "Do you like science?"
+        },
+        {
+          "id": "cn-new-p1-10-q2",
+          "text": "When did you start to learn about science?"
+        },
+        {
+          "id": "cn-new-p1-10-q3",
+          "text": "Which science subject is interesting to you?"
+        },
+        {
+          "id": "cn-new-p1-10-q4",
+          "text": "What kinds of interesting things have you done with science?"
+        },
+        {
+          "id": "cn-new-p1-10-q5",
+          "text": "Do you like watching science TV programs?"
+        },
+        {
+          "id": "cn-new-p1-10-q6",
+          "text": "Do Chinese people often visit science museums?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-11",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Mirrors",
+      "questions": [
+        {
+          "id": "cn-new-p1-11-q1",
+          "text": "Do you like looking at yourself in the mirror? How often?"
+        },
+        {
+          "id": "cn-new-p1-11-q2",
+          "text": "Have you ever bought mirrors?"
+        },
+        {
+          "id": "cn-new-p1-11-q3",
+          "text": "Do you usually take a mirror with you？ Would you use mirrors to decorate your room?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-12",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Outer space and stars",
+      "questions": [
+        {
+          "id": "cn-new-p1-12-q1",
+          "text": "Have you ever learnt about outer space and stars?"
+        },
+        {
+          "id": "cn-new-p1-12-q2",
+          "text": "Do you like science fiction movies? Why?"
+        },
+        {
+          "id": "cn-new-p1-12-q3",
+          "text": "Do you want to know more about outer space?"
+        },
+        {
+          "id": "cn-new-p1-12-q4",
+          "text": "Do you want to go into outer space in the future?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-13",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Singing",
+      "questions": [
+        {
+          "id": "cn-new-p1-13-q1",
+          "text": "Do you like singing? Why?"
+        },
+        {
+          "id": "cn-new-p1-13-q2",
+          "text": "Have you ever learnt how to sing?"
+        },
+        {
+          "id": "cn-new-p1-13-q3",
+          "text": "Who do you want to sing for?"
+        },
+        {
+          "id": "cn-new-p1-13-q4",
+          "text": "Do you think singing can bring happiness to people?"
+        },
+        {
+          "id": "cn-new-p1-13-q5",
+          "text": "Do you like listening to others singing?"
+        },
+        {
+          "id": "cn-new-p1-13-q6",
+          "text": "Have you ever taken a singing class?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-14",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Clothing",
+      "questions": [
+        {
+          "id": "cn-new-p1-14-q1",
+          "text": "What kind of clothes do you like to wear?"
+        },
+        {
+          "id": "cn-new-p1-14-q2",
+          "text": "Do you prefer to wear comfortable and casual clothes or smart clothes?"
+        },
+        {
+          "id": "cn-new-p1-14-q3",
+          "text": "Do you like wearing T-shirts?"
+        },
+        {
+          "id": "cn-new-p1-14-q4",
+          "text": "Do you spend a lot of time choosing clothes?"
+        },
+        {
+          "id": "cn-new-p1-14-q5",
+          "text": "Do you wear different styles of clothes on weekdays and weekends?"
+        },
+        {
+          "id": "cn-new-p1-14-q6",
+          "text": "What colour clothes do you like?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-15",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Jokes & Comedies",
+      "questions": [
+        {
+          "id": "cn-new-p1-15-q1",
+          "text": "Are you good at telling jokes?"
+        },
+        {
+          "id": "cn-new-p1-15-q2",
+          "text": "Do your friends like to tell jokes?"
+        },
+        {
+          "id": "cn-new-p1-15-q3",
+          "text": "Do you like to watch comedies?"
+        },
+        {
+          "id": "cn-new-p1-15-q4",
+          "text": "Have you ever watched a live show?"
+        },
+        {
+          "id": "cn-new-p1-15-q5",
+          "text": "Are comedy shows popular in your country?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p1-16",
+      "region": "一、大陆地区新题",
+      "type": "part1",
+      "title": "Headphones",
+      "questions": [
+        {
+          "id": "cn-new-p1-16-q1",
+          "text": "Do you use headphones?"
+        },
+        {
+          "id": "cn-new-p1-16-q2",
+          "text": "What type of headphones do you use?"
+        },
+        {
+          "id": "cn-new-p1-16-q3",
+          "text": "When would you use headphones?"
+        },
+        {
+          "id": "cn-new-p1-16-q4",
+          "text": "In what conditions would you not use headphones?"
+        },
+        {
+          "id": "cn-new-p1-16-q5",
+          "text": "Is wearing headphones comfortable?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-01",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "喜欢或不喜欢的高建筑",
+      "cue": {
+        "id": "cn-new-p23-01-cue",
+        "topic": "Describe a tall building you like or dislike",
+        "points": [
+          "What it is used for",
+          "Where it is",
+          "What it looks like",
+          "And explain why you like/dislike it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-01-p3-1",
+          "text": "Are there many tall buildings in your country?"
+        },
+        {
+          "id": "cn-new-p23-01-p3-2",
+          "text": "What are the differences between those tall buildings in your country?"
+        },
+        {
+          "id": "cn-new-p23-01-p3-3",
+          "text": "Why are different places laid out and designed differently?"
+        },
+        {
+          "id": "cn-new-p23-01-p3-4",
+          "text": "What are the advantages of living in tall buildings?"
+        },
+        {
+          "id": "cn-new-p23-01-p3-5",
+          "text": "Why do some people like to remodel and decorate their homes themselves?"
+        },
+        {
+          "id": "cn-new-p23-01-p3-6",
+          "text": "What kind of interior design style do most people like?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-02",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "有趣视频",
+      "cue": {
+        "id": "cn-new-p23-02-cue",
+        "topic": "Describe an interesting video",
+        "points": [
+          "When and where you watched it",
+          "What it is about",
+          "Why you watched it",
+          "And explain how you feel about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-02-p3-1",
+          "text": "What kind of videos do people in your country like to watch?"
+        },
+        {
+          "id": "cn-new-p23-02-p3-2",
+          "text": "Which is more helpful, watching videos or reading books?"
+        },
+        {
+          "id": "cn-new-p23-02-p3-3",
+          "text": "What skills can people learn from watching videos?"
+        },
+        {
+          "id": "cn-new-p23-02-p3-4",
+          "text": "Are there any differences between the videos that young people and old people like to watch?"
+        },
+        {
+          "id": "cn-new-p23-02-p3-5",
+          "text": "Are there any differences between the videos that young men and young women like to watch?"
+        },
+        {
+          "id": "cn-new-p23-02-p3-6",
+          "text": "What makes a video go viral online?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-03",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "去过的无聊地方",
+      "cue": {
+        "id": "cn-new-p23-03-cue",
+        "topic": "Describe a boring place",
+        "points": [
+          "Where it is",
+          "Who you went there with",
+          "What you did there",
+          "And explain why you think it is a boring place"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-03-p3-1",
+          "text": "Why do most children think education is boring?"
+        },
+        {
+          "id": "cn-new-p23-03-p3-2",
+          "text": "Why aren’t young people willing to listen to the experiences of older people?"
+        },
+        {
+          "id": "cn-new-p23-03-p3-3",
+          "text": "What can people do when they feel bored?"
+        },
+        {
+          "id": "cn-new-p23-03-p3-4",
+          "text": "Why are some teachers’ classes boring? Are there any solutions?"
+        },
+        {
+          "id": "cn-new-p23-03-p3-5",
+          "text": "Why do some young people feel bored when talking with old people?"
+        },
+        {
+          "id": "cn-new-p23-03-p3-6",
+          "text": "Do most people think news about celebrities is boring?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-04",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "早起经历",
+      "cue": {
+        "id": "cn-new-p23-04-cue",
+        "topic": "Describe a time when you got up early",
+        "points": [
+          "When it was",
+          "What you did",
+          "Why you got up early",
+          "And how you felt about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-04-p3-1",
+          "text": "Do you know anyone who likes to get up early?"
+        },
+        {
+          "id": "cn-new-p23-04-p3-2",
+          "text": "Why do people get up early?"
+        },
+        {
+          "id": "cn-new-p23-04-p3-3",
+          "text": "What kinds of occasions need people to arrive early?"
+        },
+        {
+          "id": "cn-new-p23-04-p3-4",
+          "text": "Why do some people like to stay up late?"
+        },
+        {
+          "id": "cn-new-p23-04-p3-5",
+          "text": "Is it good to arrive early in any situation?"
+        },
+        {
+          "id": "cn-new-p23-04-p3-6",
+          "text": "What kind of people like getting up early?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-05",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "喜欢在家/花园种菜的人",
+      "cue": {
+        "id": "cn-new-p23-05-cue",
+        "topic": "Describe a person who loves to grow plants (e.g. vegetables, flowers) at home or in the garden",
+        "points": [
+          "Who this person is",
+          "What plants he/she grows",
+          "How he/she grows the plants",
+          "And explain why he/she loves growing plants"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-05-p3-1",
+          "text": "What are the advantages of growing vegetables or flowers at home?"
+        },
+        {
+          "id": "cn-new-p23-05-p3-2",
+          "text": "Do many people grow vegetables or flowers at home in your country?"
+        },
+        {
+          "id": "cn-new-p23-05-p3-3",
+          "text": "Is it easy to grow plants at home?"
+        },
+        {
+          "id": "cn-new-p23-05-p3-4",
+          "text": "Why do some people like to grow plants?"
+        },
+        {
+          "id": "cn-new-p23-05-p3-5",
+          "text": "Why do some people prefer to grow their own fruits and vegetables instead of buying them from the market?"
+        },
+        {
+          "id": "cn-new-p23-05-p3-6",
+          "text": "Do you think students should learn to grow plant?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-06",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "想颁布的新法律",
+      "cue": {
+        "id": "cn-new-p23-06-cue",
+        "topic": "Describe a new law you would like to introduce in your country",
+        "points": [
+          "What law it is",
+          "What changes this law brings",
+          "Whether this new law will be popular",
+          "How you came up with the new law",
+          "And explain how you feel about this new law"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-06-p3-1",
+          "text": "What rules should students follow at school?"
+        },
+        {
+          "id": "cn-new-p23-06-p3-2",
+          "text": "Do people in your country usually obey the law?"
+        },
+        {
+          "id": "cn-new-p23-06-p3-3",
+          "text": "What kinds of behavior are considered as good behavior?"
+        },
+        {
+          "id": "cn-new-p23-06-p3-4",
+          "text": "Do you think children can learn about the law outside of school?"
+        },
+        {
+          "id": "cn-new-p23-06-p3-5",
+          "text": "What are the benefits for people to obey rules?"
+        },
+        {
+          "id": "cn-new-p23-06-p3-6",
+          "text": "How can parents teach children to obey rules?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-07",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "发小",
+      "cue": {
+        "id": "cn-new-p23-07-cue",
+        "topic": "Describe a friend from your childhood",
+        "points": [
+          "Who he/she is",
+          "Where and how you met each other",
+          "What you often did together",
+          "And explain what made you like him/her"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-07-p3-1",
+          "text": "Do you still keep in touch with your friends from childhood? Why or why not?"
+        },
+        {
+          "id": "cn-new-p23-07-p3-2",
+          "text": "How important is childhood friendship to children?"
+        },
+        {
+          "id": "cn-new-p23-07-p3-3",
+          "text": "What do you think of communicating via social media?"
+        },
+        {
+          "id": "cn-new-p23-07-p3-4",
+          "text": "Do you think online communication through social media will replace face-to-face communication?"
+        },
+        {
+          "id": "cn-new-p23-07-p3-5",
+          "text": "What's the difference between having younger friends and older friends?"
+        },
+        {
+          "id": "cn-new-p23-07-p3-6",
+          "text": "Has technology changed people's friendships? How?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-08",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "想从事医疗行业的人",
+      "cue": {
+        "id": "cn-new-p23-08-cue",
+        "topic": "Describe a person you know who would like to choose a career in the medical field (e.g. a doctor, a nurse)",
+        "points": [
+          "When you knew him/her",
+          "When he/she started to think about that",
+          "What he/she would like to do",
+          "And explain why he/she would like to choose this career"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-08-p3-1",
+          "text": "Do you think being a doctor is easy or difficult?"
+        },
+        {
+          "id": "cn-new-p23-08-p3-2",
+          "text": "Do you think learning biology is interesting for children?"
+        },
+        {
+          "id": "cn-new-p23-08-p3-3",
+          "text": "Why do some children want to become doctors?"
+        },
+        {
+          "id": "cn-new-p23-08-p3-4",
+          "text": "Do you think governments should put a large amount of money into medical research?"
+        },
+        {
+          "id": "cn-new-p23-08-p3-5",
+          "text": "Why is some doctors’ pay high and others’ low?"
+        },
+        {
+          "id": "cn-new-p23-08-p3-6",
+          "text": "Do you think doctors should be paid more?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-09",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "拥有成功商业的人",
+      "cue": {
+        "id": "cn-new-p23-09-cue",
+        "topic": "Describe a person you know who has a successful business",
+        "points": [
+          "Who this person is",
+          "How you got to know him/her",
+          "Why and how he/she started the business",
+          "What business he/she does",
+          "And explain why you think the business is successful"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-09-p3-1",
+          "text": "Why do some people start their own business?"
+        },
+        {
+          "id": "cn-new-p23-09-p3-2",
+          "text": "Should governments provide financial support to start-ups?"
+        },
+        {
+          "id": "cn-new-p23-09-p3-3",
+          "text": "Do most people prefer shopping at big stores or small stores?"
+        },
+        {
+          "id": "cn-new-p23-09-p3-4",
+          "text": "What makes a business successful?"
+        },
+        {
+          "id": "cn-new-p23-09-p3-5",
+          "text": "What makes a business fail?"
+        },
+        {
+          "id": "cn-new-p23-09-p3-6",
+          "text": "Is it easy to set up a new business in your country?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-10",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "近期改变的计划",
+      "cue": {
+        "id": "cn-new-p23-10-cue",
+        "topic": "Describe a plan that you had to change recently",
+        "points": [
+          "When this happened",
+          "What made you change the plan",
+          "What the new plan was",
+          "And how you felt about the change"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-10-p3-1",
+          "text": "Do people often change their plans?"
+        },
+        {
+          "id": "cn-new-p23-10-p3-2",
+          "text": "Would you tell others if you change your plan?"
+        },
+        {
+          "id": "cn-new-p23-10-p3-3",
+          "text": "Why do you think parents still make plans for their children nowadays?"
+        },
+        {
+          "id": "cn-new-p23-10-p3-4",
+          "text": "How does technology help people make plans?"
+        },
+        {
+          "id": "cn-new-p23-10-p3-5",
+          "text": "What kind of plans do people often make?"
+        },
+        {
+          "id": "cn-new-p23-10-p3-6",
+          "text": "Do you think people like the process of making plans more, or the moment of carrying them out?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-11",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "在团队中工作",
+      "cue": {
+        "id": "cn-new-p23-11-cue",
+        "topic": "Describe a time when you worked in a group",
+        "points": [
+          "What you did",
+          "Who you worked with",
+          "What problems you faced",
+          "And explain why you worked in the group"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-11-p3-1",
+          "text": "Why do some people prefer to work by themselves?"
+        },
+        {
+          "id": "cn-new-p23-11-p3-2",
+          "text": "What should a leader do to make team members want to follow him or her?"
+        },
+        {
+          "id": "cn-new-p23-11-p3-3",
+          "text": "Should students learn to do group work?"
+        },
+        {
+          "id": "cn-new-p23-11-p3-4",
+          "text": "What group tasks are there in schools?"
+        },
+        {
+          "id": "cn-new-p23-11-p3-5",
+          "text": "What advantages are there for students experiencing teamwork at school?"
+        },
+        {
+          "id": "cn-new-p23-11-p3-6",
+          "text": "How can you tell if a person is a good leader?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-12",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "重要决定",
+      "cue": {
+        "id": "cn-new-p23-12-cue",
+        "topic": "Describe an important decision that you made",
+        "points": [
+          "What the decision was",
+          "How you made your decision",
+          "What the results of the decision were",
+          "And explain why it was important"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-12-p3-1",
+          "text": "Do you think children sometimes have to make important decisions?"
+        },
+        {
+          "id": "cn-new-p23-12-p3-2",
+          "text": "What important decisions do teenagers need to make after graduation?"
+        },
+        {
+          "id": "cn-new-p23-12-p3-3",
+          "text": "Who can children turn to for help when making a decision?"
+        },
+        {
+          "id": "cn-new-p23-12-p3-4",
+          "text": "Do you think advertisements can influence our decisions when shopping?"
+        },
+        {
+          "id": "cn-new-p23-12-p3-5",
+          "text": "Do you think the influence of advertising is good?"
+        },
+        {
+          "id": "cn-new-p23-12-p3-6",
+          "text": "How do people usually make important decisions?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-13",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "喜欢的现场体育赛事",
+      "cue": {
+        "id": "cn-new-p23-13-cue",
+        "topic": "Describe a live sports event you watched and liked",
+        "points": [
+          "What it was",
+          "When and where you watched it",
+          "Who you watched it with",
+          "And explain why you liked it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-13-p3-1",
+          "text": "Why do some people like to watch sports events?"
+        },
+        {
+          "id": "cn-new-p23-13-p3-2",
+          "text": "Where do people normally watch sports events?"
+        },
+        {
+          "id": "cn-new-p23-13-p3-3",
+          "text": "What are the advantages of watching sports events online?"
+        },
+        {
+          "id": "cn-new-p23-13-p3-4",
+          "text": "What sports matches are suitable for children to attend?"
+        },
+        {
+          "id": "cn-new-p23-13-p3-5",
+          "text": "Why do some people spend a lot going to other countries to watch sports events?"
+        },
+        {
+          "id": "cn-new-p23-13-p3-6",
+          "text": "What sports games are popular in your country?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-14",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "特别场合的食物",
+      "cue": {
+        "id": "cn-new-p23-14-cue",
+        "topic": "Describe a food that people eat on special occasions/events",
+        "points": [
+          "What it is",
+          "What the special event/occasion is",
+          "How it is cooked/made",
+          "And explain why people eat it on that special occasion/event"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-14-p3-1",
+          "text": "Why are there special foods on special occasions or events?"
+        },
+        {
+          "id": "cn-new-p23-14-p3-2",
+          "text": "What are the differences between everyday food and festival food?"
+        },
+        {
+          "id": "cn-new-p23-14-p3-3",
+          "text": "Are there any differences between the food people eat today and the food people ate in the past?"
+        },
+        {
+          "id": "cn-new-p23-14-p3-4",
+          "text": "Do people today prefer eating at home or in a restaurant?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-15",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "擅长学习和说语言的人",
+      "cue": {
+        "id": "cn-new-p23-15-cue",
+        "topic": "Describe a person who is good at learning and speaking new languages",
+        "points": [
+          "How you got to know him/her",
+          "How he/she learns a new language",
+          "What languages he/she can speak",
+          "And explain how you feel about him/her"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-15-p3-1",
+          "text": "Are there many people who can speak foreign languages in your country?"
+        },
+        {
+          "id": "cn-new-p23-15-p3-2",
+          "text": "Does speaking other languages help at work?"
+        },
+        {
+          "id": "cn-new-p23-15-p3-3",
+          "text": "Do people learn any languages other than English?"
+        },
+        {
+          "id": "cn-new-p23-15-p3-4",
+          "text": "Why is it easier for children to learn new things than for adults?"
+        },
+        {
+          "id": "cn-new-p23-15-p3-5",
+          "text": "How do people learn new things?"
+        },
+        {
+          "id": "cn-new-p23-15-p3-6",
+          "text": "What is the most important thing for learning a language well?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-16",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "遇到的科技问题",
+      "cue": {
+        "id": "cn-new-p23-16-cue",
+        "topic": "Describe a challenging technological problem you faced",
+        "points": [
+          "What the problem was",
+          "When and where you faced it",
+          "How challenging it was",
+          "And explain how you solved it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-16-p3-1",
+          "text": "What are the advantages and disadvantages of AI?"
+        },
+        {
+          "id": "cn-new-p23-16-p3-2",
+          "text": "Do you think people today should learn about AI technology?"
+        },
+        {
+          "id": "cn-new-p23-16-p3-3",
+          "text": "Should children learn to use AI?"
+        },
+        {
+          "id": "cn-new-p23-16-p3-4",
+          "text": "How can AI help in our lives?"
+        },
+        {
+          "id": "cn-new-p23-16-p3-5",
+          "text": "Do you think students are overly reliant on AI?"
+        },
+        {
+          "id": "cn-new-p23-16-p3-6",
+          "text": "What can teachers do to stop students from relying too much on AI?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-17",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "名人出演的广告",
+      "cue": {
+        "id": "cn-new-p23-17-cue",
+        "topic": "Describe an advertisement with a famous person in it",
+        "points": [
+          "Who the person is",
+          "Where you can see it",
+          "What the advertisement is about",
+          "And explain how you feel about the advertisement"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-17-p3-1",
+          "text": "What are the advantages and disadvantages of advertisements?"
+        },
+        {
+          "id": "cn-new-p23-17-p3-2",
+          "text": "Why are many advertisements endorsed by celebrities? How useful are they?"
+        },
+        {
+          "id": "cn-new-p23-17-p3-3",
+          "text": "What is the most important factor in an advertisement?"
+        },
+        {
+          "id": "cn-new-p23-17-p3-4",
+          "text": "Why are some advertisements boring?"
+        },
+        {
+          "id": "cn-new-p23-17-p3-5",
+          "text": "Is advertising important for a company? Why?"
+        },
+        {
+          "id": "cn-new-p23-17-p3-6",
+          "text": "Which is more effective, online advertising or offline advertising?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-18",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "推荐旅行过的地方",
+      "cue": {
+        "id": "cn-new-p23-18-cue",
+        "topic": "Describe a place you have travelled to that you would like to recommend to others",
+        "points": [
+          "What it is",
+          "Where it is",
+          "What you saw and did there",
+          "And explain why you would like to recommend it to others"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-18-p3-1",
+          "text": "Where do people in your country often go for holidays?"
+        },
+        {
+          "id": "cn-new-p23-18-p3-2",
+          "text": "What is the ideal length for a holiday?"
+        },
+        {
+          "id": "cn-new-p23-18-p3-3",
+          "text": "How do people usually plan holidays?"
+        },
+        {
+          "id": "cn-new-p23-18-p3-4",
+          "text": "Is it important to plan a holiday ahead?"
+        },
+        {
+          "id": "cn-new-p23-18-p3-5",
+          "text": "Why do many countries try to attract people to visit?"
+        },
+        {
+          "id": "cn-new-p23-18-p3-6",
+          "text": "How do people decide when to travel?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-19",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "喜欢拜访但不想住的家",
+      "cue": {
+        "id": "cn-new-p23-19-cue",
+        "topic": "Describe a home that you like to visit but do not want to live in",
+        "points": [
+          "Where it is",
+          "What it is like",
+          "Why you like to visit it",
+          "And explain why you would not like to live there"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-19-p3-1",
+          "text": "Do Chinese people like to visit others’ homes?"
+        },
+        {
+          "id": "cn-new-p23-19-p3-2",
+          "text": "What do Chinese people do when they visit others?"
+        },
+        {
+          "id": "cn-new-p23-19-p3-3",
+          "text": "What kind of place do people in your country like to live in?"
+        },
+        {
+          "id": "cn-new-p23-19-p3-4",
+          "text": "What's the difference between homes in cities and those in the countryside?"
+        },
+        {
+          "id": "cn-new-p23-19-p3-5",
+          "text": "What kind of gifts do people usually bring when they visit others?"
+        },
+        {
+          "id": "cn-new-p23-19-p3-6",
+          "text": "How often do you visit your relatives or friends?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-20",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "包含动物的故事或书",
+      "cue": {
+        "id": "cn-new-p23-20-cue",
+        "topic": "Describe a story/book with animals in it",
+        "points": [
+          "What animals are in it",
+          "What the story/book is about",
+          "Why you read the story/book",
+          "And explain what you think of this story/book"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-20-p3-1",
+          "text": "Should schools teach children about animals?"
+        },
+        {
+          "id": "cn-new-p23-20-p3-2",
+          "text": "Some people think pets should not be kept in cities. What do you think?"
+        },
+        {
+          "id": "cn-new-p23-20-p3-3",
+          "text": "Many people regard pets as members of their family. What do you think?"
+        },
+        {
+          "id": "cn-new-p23-20-p3-4",
+          "text": "Do many people keep pets in your country?"
+        },
+        {
+          "id": "cn-new-p23-20-p3-5",
+          "text": "What are the advantages of keeping a pet?"
+        },
+        {
+          "id": "cn-new-p23-20-p3-6",
+          "text": "Why do people always tell children stories with animals?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-21",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "别人帮助解决问题",
+      "cue": {
+        "id": "cn-new-p23-21-cue",
+        "topic": "Describe a time when a person did something to help you solve a problem",
+        "points": [
+          "Who the person is",
+          "What the problem was",
+          "How he/she helped you",
+          "And explain how you felt about the experience"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-21-p3-1",
+          "text": "How important is it for schools to help children become smarter?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-22",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "保护环境的法律",
+      "cue": {
+        "id": "cn-new-p23-22-cue",
+        "topic": "Describe a law on environmental protection",
+        "points": [
+          "What it is",
+          "How you first learned about it",
+          "Who benefits from it",
+          "And explain how you feel about this law"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-22-p3-1",
+          "text": "What kinds of rules do schools in China have?"
+        },
+        {
+          "id": "cn-new-p23-22-p3-2",
+          "text": "Do you think school rules are important?"
+        },
+        {
+          "id": "cn-new-p23-22-p3-3",
+          "text": "Are children unhappy with the school rules?"
+        },
+        {
+          "id": "cn-new-p23-22-p3-4",
+          "text": "How can parents and teachers help children understand and follow rules?"
+        },
+        {
+          "id": "cn-new-p23-22-p3-5",
+          "text": "What are the rules people should obey at work?"
+        },
+        {
+          "id": "cn-new-p23-22-p3-6",
+          "text": "What is the purpose of punishment?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-23",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "很久没收到回复的信息",
+      "cue": {
+        "id": "cn-new-p23-23-cue",
+        "topic": "Describe a time when you sent a message or an email to someone but received no reply for a long time",
+        "points": [
+          "Who you sent it to",
+          "What the message/email was about",
+          "Whether you finally received the reply",
+          "And explain how you felt about the experience"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-23-p3-1",
+          "text": "In what situations do people spend a long time responding to others’ messages?"
+        },
+        {
+          "id": "cn-new-p23-23-p3-2",
+          "text": "In what situations do people not respond to messages at all?"
+        },
+        {
+          "id": "cn-new-p23-23-p3-3",
+          "text": "What would you do if you did not receive a reply after sending out a message?"
+        },
+        {
+          "id": "cn-new-p23-23-p3-4",
+          "text": "Why do some people prefer sending a message instead of making a call?"
+        },
+        {
+          "id": "cn-new-p23-23-p3-5",
+          "text": "How do you show your respect in your messages?"
+        },
+        {
+          "id": "cn-new-p23-23-p3-6",
+          "text": "Why do some people feel angry when others don’t reply to their message?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-24",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "长久目标/抱负",
+      "cue": {
+        "id": "cn-new-p23-24-cue",
+        "topic": "Describe a long-term goal/ambition you would like to achieve",
+        "points": [
+          "How long you have had this goal/ambition",
+          "What it is",
+          "How you will achieve it",
+          "And explain why you set it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-24-p3-1",
+          "text": "Why should children have ambitions?"
+        },
+        {
+          "id": "cn-new-p23-24-p3-2",
+          "text": "What do you think of people going after high positions?"
+        },
+        {
+          "id": "cn-new-p23-24-p3-3",
+          "text": "Why are some young people keen on being fans of superstars?"
+        },
+        {
+          "id": "cn-new-p23-24-p3-4",
+          "text": "Is it good for a person to be ambitious?"
+        },
+        {
+          "id": "cn-new-p23-24-p3-5",
+          "text": "Do you think it is necessary to be ambitious when working in a team in a company?"
+        },
+        {
+          "id": "cn-new-p23-24-p3-6",
+          "text": "Should parents support their children in pursuing their ambitions?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-25",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "遇到困难终成功的人",
+      "cue": {
+        "id": "cn-new-p23-25-cue",
+        "topic": "Describe a person who met difficulties but succeeded",
+        "points": [
+          "Who this person is",
+          "What difficulties he met",
+          "How he overcame the difficulties",
+          "And explain how you feel about him"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-25-p3-1",
+          "text": "In your country, what industry is it easier to be successful in?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-26",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "改变重要想法",
+      "cue": {
+        "id": "cn-new-p23-26-cue",
+        "topic": "Describe a time when you changed an important opinion of yours",
+        "points": [
+          "When you changed your opinion",
+          "What the original opinion was",
+          "Why you changed it",
+          "And explain how you felt about the experience"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-26-p3-1",
+          "text": "When do most children begin to have their own opinions?"
+        },
+        {
+          "id": "cn-new-p23-26-p3-2",
+          "text": "Whose opinions are more important to children, their parents' or teachers'?"
+        },
+        {
+          "id": "cn-new-p23-26-p3-3",
+          "text": "Do children communicate more with teachers or with parents?"
+        },
+        {
+          "id": "cn-new-p23-26-p3-4",
+          "text": "Who do young people like to share opinions with?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-27",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "想要颁布的环保法律",
+      "cue": {
+        "id": "cn-new-p23-27-cue",
+        "topic": "Describe an environmental law you would like your country to introduce",
+        "points": [
+          "What law it should be",
+          "Why people should follow the law",
+          "Whether the law will be popular",
+          "And explain how you feel about this law"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-27-p3-1",
+          "text": "How does technology affect the law?"
+        },
+        {
+          "id": "cn-new-p23-27-p3-2",
+          "text": "What kinds of rules do schools in China have?"
+        },
+        {
+          "id": "cn-new-p23-27-p3-3",
+          "text": "Will there be a law that is universally accepted?"
+        },
+        {
+          "id": "cn-new-p23-27-p3-4",
+          "text": "What environmental laws does your country already have?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-28",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "当地新闻",
+      "cue": {
+        "id": "cn-new-p23-28-cue",
+        "topic": "Describe a piece of local news that people are interested in",
+        "points": [
+          "What it was about",
+          "Where you saw/heard it",
+          "Who was involved",
+          "And explain why people were interested in it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-28-p3-1",
+          "text": "Do people read the newspaper where you live?"
+        },
+        {
+          "id": "cn-new-p23-28-p3-2",
+          "text": "Do people prefer local or international news?"
+        },
+        {
+          "id": "cn-new-p23-28-p3-3",
+          "text": "Do you think it's important to have a national identity?"
+        },
+        {
+          "id": "cn-new-p23-28-p3-4",
+          "text": "How can people develop their national identity?"
+        }
+      ]
+    },
+    {
+      "id": "cn-new-p23-29",
+      "region": "一、大陆地区新题",
+      "type": "part23",
+      "title": "近期改变",
+      "cue": {
+        "id": "cn-new-p23-29-cue",
+        "topic": "Describe a change that you made recently",
+        "points": [
+          "What the change was",
+          "What caused the change",
+          "What you did for the change",
+          "And explain how you feel about the change"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-new-p23-29-p3-1",
+          "text": "Do you think it is good to change one’s daily routine?"
+        },
+        {
+          "id": "cn-new-p23-29-p3-2",
+          "text": "Do you think it is good to change jobs?"
+        },
+        {
+          "id": "cn-new-p23-29-p3-3",
+          "text": "Is it good for people to get a job promotion?"
+        },
+        {
+          "id": "cn-new-p23-29-p3-4",
+          "text": "Do people often make plans around their regular routines?"
+        },
+        {
+          "id": "cn-new-p23-29-p3-5",
+          "text": "Who tend to change their daily routine more, young people or old people?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-01",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Food",
+      "questions": [
+        {
+          "id": "cn-old-p1-01-q1",
+          "text": "What is your favourite food?"
+        },
+        {
+          "id": "cn-old-p1-01-q2",
+          "text": "What kind of food did you like when you were young?"
+        },
+        {
+          "id": "cn-old-p1-01-q3",
+          "text": "Do you eat different foods at different times of the year?"
+        },
+        {
+          "id": "cn-old-p1-01-q4",
+          "text": "Has your favourite food changed since you were a child?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-02",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Pets and Animals",
+      "questions": [
+        {
+          "id": "cn-old-p1-02-q1",
+          "text": "What's your favourite animal? Why?"
+        },
+        {
+          "id": "cn-old-p1-02-q2",
+          "text": "Where do you prefer to keep your pet, indoors or outdoors?"
+        },
+        {
+          "id": "cn-old-p1-02-q3",
+          "text": "Have you ever had a pet before?"
+        },
+        {
+          "id": "cn-old-p1-02-q4",
+          "text": "What is the most popular animal in China?"
+        },
+        {
+          "id": "cn-old-p1-02-q5",
+          "text": "Have you ever visited a zoo?"
+        },
+        {
+          "id": "cn-old-p1-02-q6",
+          "text": "How often do you visit a zoo?"
+        },
+        {
+          "id": "cn-old-p1-02-q7",
+          "text": "Are there many people keeping pets in your country?"
+        },
+        {
+          "id": "cn-old-p1-02-q8",
+          "text": "Should schools teach students knowledge about pets or animals?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-03",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Sports team",
+      "questions": [
+        {
+          "id": "cn-old-p1-03-q1",
+          "text": "Have you ever been part of a sports team?"
+        },
+        {
+          "id": "cn-old-p1-03-q2",
+          "text": "Is team sports popular in your culture?"
+        },
+        {
+          "id": "cn-old-p1-03-q3",
+          "text": "Do you like watching team games? Why?"
+        },
+        {
+          "id": "cn-old-p1-03-q4",
+          "text": "What are the differences between team sports and individual sports?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-04",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Hobby",
+      "questions": [
+        {
+          "id": "cn-old-p1-04-q1",
+          "text": "Do you have any hobbies?"
+        },
+        {
+          "id": "cn-old-p1-04-q2",
+          "text": "Did you have any hobbies when you were a child?"
+        },
+        {
+          "id": "cn-old-p1-04-q3",
+          "text": "Do you have a hobby that you’ve had since childhood?"
+        },
+        {
+          "id": "cn-old-p1-04-q4",
+          "text": "Do you have the same hobbies as your family members?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-05",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Morning time",
+      "questions": [
+        {
+          "id": "cn-old-p1-05-q1",
+          "text": "Do you like getting up early in the morning?"
+        },
+        {
+          "id": "cn-old-p1-05-q2",
+          "text": "What do you usually do in the morning?"
+        },
+        {
+          "id": "cn-old-p1-05-q3",
+          "text": "What did you do in the morning when you were little? Why?"
+        },
+        {
+          "id": "cn-old-p1-05-q4",
+          "text": "Are there any differences between what you do in the morning now and what you did in the past?"
+        },
+        {
+          "id": "cn-old-p1-05-q5",
+          "text": "Do you spend your mornings doing the same things on both weekends and weekdays? Why?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-06",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Gifts",
+      "questions": [
+        {
+          "id": "cn-old-p1-06-q1",
+          "text": "Have you ever sent handmade gifts to others?"
+        },
+        {
+          "id": "cn-old-p1-06-q2",
+          "text": "Have you ever received a great gift?"
+        },
+        {
+          "id": "cn-old-p1-06-q3",
+          "text": "What do you consider when choosing a gift?"
+        },
+        {
+          "id": "cn-old-p1-06-q4",
+          "text": "Do you think you are good at choosing gifts?"
+        },
+        {
+          "id": "cn-old-p1-06-q5",
+          "text": "What gift have you received recently?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-07",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Reading",
+      "questions": [
+        {
+          "id": "cn-old-p1-07-q1",
+          "text": "Do you like reading?"
+        },
+        {
+          "id": "cn-old-p1-07-q2",
+          "text": "Do you prefer to read on paper or on a screen?"
+        },
+        {
+          "id": "cn-old-p1-07-q3",
+          "text": "When do you need to read carefully, and when not?"
+        },
+        {
+          "id": "cn-old-p1-07-q4",
+          "text": "Do you prefer scanning or detailed reading?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-08",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Walking",
+      "questions": [
+        {
+          "id": "cn-old-p1-08-q1",
+          "text": "Do you walk a lot?"
+        },
+        {
+          "id": "cn-old-p1-08-q2",
+          "text": "Did you often go outside to have a walk when you were a child?"
+        },
+        {
+          "id": "cn-old-p1-08-q3",
+          "text": "Why do people like to walk in parks?"
+        },
+        {
+          "id": "cn-old-p1-08-q4",
+          "text": "Where would you like to take a long walk if you had the chance?"
+        },
+        {
+          "id": "cn-old-p1-08-q5",
+          "text": "Where did you go for a walk lately?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-09",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Typing",
+      "questions": [
+        {
+          "id": "cn-old-p1-09-q1",
+          "text": "Do you prefer typing or handwriting?"
+        },
+        {
+          "id": "cn-old-p1-09-q2",
+          "text": "Do you type on a desktop or laptop keyboard every day?"
+        },
+        {
+          "id": "cn-old-p1-09-q3",
+          "text": "When did you learn how to type on a keyboard?"
+        },
+        {
+          "id": "cn-old-p1-09-q4",
+          "text": "How do you improve your typing?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-10",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Scenery",
+      "questions": [
+        {
+          "id": "cn-old-p1-10-q1",
+          "text": "Do you look out the window at the scenery when travelling by bus or car?"
+        },
+        {
+          "id": "cn-old-p1-10-q2",
+          "text": "Do you prefer the mountains or the sea?"
+        },
+        {
+          "id": "cn-old-p1-10-q3",
+          "text": "Do you like to take scenery pictures?"
+        },
+        {
+          "id": "cn-old-p1-10-q4",
+          "text": "What are the most beautiful sights you have seen while traveling?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-11",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Building",
+      "questions": [
+        {
+          "id": "cn-old-p1-11-q1",
+          "text": "Are there tall buildings near your home?"
+        },
+        {
+          "id": "cn-old-p1-11-q2",
+          "text": "Do you take photos of buildings?"
+        },
+        {
+          "id": "cn-old-p1-11-q3",
+          "text": "Is there a building that you would like to visit?"
+        },
+        {
+          "id": "cn-old-p1-11-q4",
+          "text": "Do you want to live in a tall building?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-12",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Childhood activities",
+      "questions": [
+        {
+          "id": "cn-old-p1-12-q1",
+          "text": "What are your favourite activities?"
+        },
+        {
+          "id": "cn-old-p1-12-q2",
+          "text": "What were your favourite activities when you were a child?"
+        },
+        {
+          "id": "cn-old-p1-12-q3",
+          "text": "Did you prefer to do activities alone or with a group of people when you were a child?"
+        },
+        {
+          "id": "cn-old-p1-12-q4",
+          "text": "Are there any differences between the activities you liked when you were a child and those you like now?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-13",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Views",
+      "questions": [
+        {
+          "id": "cn-old-p1-13-q1",
+          "text": "Do you like taking pictures of different views?"
+        },
+        {
+          "id": "cn-old-p1-13-q2",
+          "text": "Do you prefer views in urban areas or rural areas?"
+        },
+        {
+          "id": "cn-old-p1-13-q3",
+          "text": "Do you prefer views in your own country or in other countries?"
+        },
+        {
+          "id": "cn-old-p1-13-q4",
+          "text": "Have you seen an unforgettable and beautiful view or scenery?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-14",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Life stages",
+      "questions": [
+        {
+          "id": "cn-old-p1-14-q1",
+          "text": "What did you often do with your friends in your childhood?"
+        },
+        {
+          "id": "cn-old-p1-14-q2",
+          "text": "What do you think is the most important at the moment?"
+        },
+        {
+          "id": "cn-old-p1-14-q3",
+          "text": "Do you have any plans for the next five years?"
+        },
+        {
+          "id": "cn-old-p1-14-q4",
+          "text": "How do people remember each stage of their lives?"
+        },
+        {
+          "id": "cn-old-p1-14-q5",
+          "text": "Do you enjoy being the age you are now?"
+        },
+        {
+          "id": "cn-old-p1-14-q6",
+          "text": "At what age do you think people are the happiest?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-15",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Spare time",
+      "questions": [
+        {
+          "id": "cn-old-p1-15-q1",
+          "text": "Do you often have free time?"
+        },
+        {
+          "id": "cn-old-p1-15-q2",
+          "text": "What do you usually do in your spare time?"
+        },
+        {
+          "id": "cn-old-p1-15-q3",
+          "text": "Which day do you have more free time on, Saturday or Sunday?"
+        },
+        {
+          "id": "cn-old-p1-15-q4",
+          "text": "Would you like to have more free time in the future?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-16",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Memory",
+      "questions": [
+        {
+          "id": "cn-old-p1-16-q1",
+          "text": "Are you good at memorising things?"
+        },
+        {
+          "id": "cn-old-p1-16-q2",
+          "text": "Have you ever forgotten something important?"
+        },
+        {
+          "id": "cn-old-p1-16-q3",
+          "text": "What do you need to remember in your daily life?"
+        },
+        {
+          "id": "cn-old-p1-16-q4",
+          "text": "How do you remember important things?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-17",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Crowded place",
+      "questions": [
+        {
+          "id": "cn-old-p1-17-q1",
+          "text": "Is the city where you live crowded?"
+        },
+        {
+          "id": "cn-old-p1-17-q2",
+          "text": "Is there a crowded place near where you live?"
+        },
+        {
+          "id": "cn-old-p1-17-q3",
+          "text": "Do you like crowded places?"
+        },
+        {
+          "id": "cn-old-p1-17-q4",
+          "text": "Do most people like crowded places?"
+        },
+        {
+          "id": "cn-old-p1-17-q5",
+          "text": "When was the last time you were in a crowded place?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-18",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Work or studies",
+      "questions": [
+        {
+          "id": "cn-old-p1-18-q1",
+          "text": "What subjects are you studying?"
+        },
+        {
+          "id": "cn-old-p1-18-q2",
+          "text": "Do you like your subject?"
+        },
+        {
+          "id": "cn-old-p1-18-q3",
+          "text": "Why did you choose to study that subject?"
+        },
+        {
+          "id": "cn-old-p1-18-q4",
+          "text": "Do you think that your subject is popular in your country?"
+        },
+        {
+          "id": "cn-old-p1-18-q5",
+          "text": "Do you have any plans for your studies in the next five years?"
+        },
+        {
+          "id": "cn-old-p1-18-q6",
+          "text": "What are the benefits of being your age?"
+        },
+        {
+          "id": "cn-old-p1-18-q7",
+          "text": "Do you want to change your major?"
+        },
+        {
+          "id": "cn-old-p1-18-q8",
+          "text": "Do you prefer to study in the mornings or in the afternoons?"
+        },
+        {
+          "id": "cn-old-p1-18-q9",
+          "text": "How much time do you spend on your studies each week?"
+        },
+        {
+          "id": "cn-old-p1-18-q10",
+          "text": "Are you looking forward to working?"
+        },
+        {
+          "id": "cn-old-p1-18-q11",
+          "text": "What technology do you use when you study?"
+        },
+        {
+          "id": "cn-old-p1-18-q12",
+          "text": "What changes would you like to see in your school?"
+        },
+        {
+          "id": "cn-old-p1-18-q13",
+          "text": "What work do you do?"
+        },
+        {
+          "id": "cn-old-p1-18-q14",
+          "text": "Why did you choose to do that type of work (or that job)?"
+        },
+        {
+          "id": "cn-old-p1-18-q15",
+          "text": "Do you like your job?"
+        },
+        {
+          "id": "cn-old-p1-18-q16",
+          "text": "What requirements did you need to meet to get your current job?"
+        },
+        {
+          "id": "cn-old-p1-18-q17",
+          "text": "Do you have any plans for your work in the next five years?"
+        },
+        {
+          "id": "cn-old-p1-18-q18",
+          "text": "What do you think is the most important at the moment?"
+        },
+        {
+          "id": "cn-old-p1-18-q19",
+          "text": "Do you want to change to another job?"
+        },
+        {
+          "id": "cn-old-p1-18-q20",
+          "text": "Do you miss being a student?"
+        },
+        {
+          "id": "cn-old-p1-18-q21",
+          "text": "What technology do you use at work?"
+        },
+        {
+          "id": "cn-old-p1-18-q22",
+          "text": "Who helps you the most? And how?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-19",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Home/accommodation",
+      "questions": [
+        {
+          "id": "cn-old-p1-19-q1",
+          "text": "What kind of house or apartment do you want to live in in the future?"
+        },
+        {
+          "id": "cn-old-p1-19-q2",
+          "text": "Are the transport facilities to your home very good?"
+        },
+        {
+          "id": "cn-old-p1-19-q3",
+          "text": "Do you prefer living in a house or an apartment?"
+        },
+        {
+          "id": "cn-old-p1-19-q4",
+          "text": "Please describe the room you live in."
+        },
+        {
+          "id": "cn-old-p1-19-q5",
+          "text": "What part of your home do you like the most?"
+        },
+        {
+          "id": "cn-old-p1-19-q6",
+          "text": "How long have you lived there?"
+        },
+        {
+          "id": "cn-old-p1-19-q7",
+          "text": "Do you plan to live there for a long time?"
+        },
+        {
+          "id": "cn-old-p1-19-q8",
+          "text": "What’s the difference between where you are living now and where you have lived in the past?"
+        },
+        {
+          "id": "cn-old-p1-19-q9",
+          "text": "Can you describe the place where you live?"
+        },
+        {
+          "id": "cn-old-p1-19-q10",
+          "text": "What room does your family spend most of the time in?"
+        },
+        {
+          "id": "cn-old-p1-19-q11",
+          "text": "What's your favorite room in your apartment or house？ What makes you feel pleasant in your home？ Do you think it is important to live in a comfortable environment？ Do you live in an apartment or a house?"
+        },
+        {
+          "id": "cn-old-p1-19-q12",
+          "text": "Who do you live with?"
+        },
+        {
+          "id": "cn-old-p1-19-q13",
+          "text": "What do you usually do in your apartment?"
+        },
+        {
+          "id": "cn-old-p1-19-q14",
+          "text": "What kinds of accommodation do you live in?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-20",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "Hometown",
+      "questions": [
+        {
+          "id": "cn-old-p1-20-q1",
+          "text": "Where is your hometown?"
+        },
+        {
+          "id": "cn-old-p1-20-q2",
+          "text": "Is that a big city or a small place?"
+        },
+        {
+          "id": "cn-old-p1-20-q3",
+          "text": "Please describe your hometown a little."
+        },
+        {
+          "id": "cn-old-p1-20-q4",
+          "text": "How long have you been living there?"
+        },
+        {
+          "id": "cn-old-p1-20-q5",
+          "text": "Do you think you will continue living there for a long time?"
+        },
+        {
+          "id": "cn-old-p1-20-q6",
+          "text": "Do you like your hometown?"
+        },
+        {
+          "id": "cn-old-p1-20-q7",
+          "text": "Do you like living there?"
+        },
+        {
+          "id": "cn-old-p1-20-q8",
+          "text": "What do you like (most) about your hometown?"
+        },
+        {
+          "id": "cn-old-p1-20-q9",
+          "text": "Is there anything you dislike about it?"
+        },
+        {
+          "id": "cn-old-p1-20-q10",
+          "text": "What's your hometown famous for？ Did you learn about the history of your hometown at school？ Are there many young people in your hometown?"
+        },
+        {
+          "id": "cn-old-p1-20-q11",
+          "text": "Is your hometown a good place for young people to pursue their careers?"
+        },
+        {
+          "id": "cn-old-p1-20-q12",
+          "text": "Have you learned anything about the history of your hometown?"
+        },
+        {
+          "id": "cn-old-p1-20-q13",
+          "text": "Did you learn about the culture of your hometown in your childhood?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-21",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "The area you live in",
+      "questions": [
+        {
+          "id": "cn-old-p1-21-q1",
+          "text": "Do you like the area that you live in?"
+        },
+        {
+          "id": "cn-old-p1-21-q2",
+          "text": "Where do you like to go in that area?"
+        },
+        {
+          "id": "cn-old-p1-21-q3",
+          "text": "Do you know any famous people in your area?"
+        },
+        {
+          "id": "cn-old-p1-21-q4",
+          "text": "What are some changes in the area recently?"
+        },
+        {
+          "id": "cn-old-p1-21-q5",
+          "text": "Do you know any of your neighbors?"
+        },
+        {
+          "id": "cn-old-p1-21-q6",
+          "text": "Are the people in your neighborhood nice and friendly?"
+        },
+        {
+          "id": "cn-old-p1-21-q7",
+          "text": "Do you live in a noisy or a quiet area?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p1-22",
+      "region": "二、大陆地区老题沿用",
+      "type": "part1",
+      "title": "The city you live in",
+      "questions": [
+        {
+          "id": "cn-old-p1-22-q1",
+          "text": "What city do you live in?"
+        },
+        {
+          "id": "cn-old-p1-22-q2",
+          "text": "Do you like this city? Why?"
+        },
+        {
+          "id": "cn-old-p1-22-q3",
+          "text": "How long have you lived in this city?"
+        },
+        {
+          "id": "cn-old-p1-22-q4",
+          "text": "Are there big changes in this city?"
+        },
+        {
+          "id": "cn-old-p1-22-q5",
+          "text": "Is this city your permanent residence?"
+        },
+        {
+          "id": "cn-old-p1-22-q6",
+          "text": "Are there people of different ages living in this city?"
+        },
+        {
+          "id": "cn-old-p1-22-q7",
+          "text": "Are the people friendly in the city?"
+        },
+        {
+          "id": "cn-old-p1-22-q8",
+          "text": "Is the city friendly to children and old people?"
+        },
+        {
+          "id": "cn-old-p1-22-q9",
+          "text": "Do you often see your neighbors?"
+        },
+        {
+          "id": "cn-old-p1-22-q10",
+          "text": "What's the weather like where you live?"
+        },
+        {
+          "id": "cn-old-p1-22-q11",
+          "text": "Would you recommend your city to others?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-01",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "完美工作",
+      "cue": {
+        "id": "cn-old-p23-01-cue",
+        "topic": "Describe a perfect job you would like to have in the future",
+        "points": [
+          "What it is",
+          "How you knew it",
+          "What you need to learn to get this job",
+          "And explain why you think it is a perfect job for you"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-01-p3-1",
+          "text": "What kind of job can be called a ‘dream job’?"
+        },
+        {
+          "id": "cn-old-p23-01-p3-2",
+          "text": "What jobs do children want to do when they grow up?"
+        },
+        {
+          "id": "cn-old-p23-01-p3-3",
+          "text": "Do people’s ideal jobs change as they grow up?"
+        },
+        {
+          "id": "cn-old-p23-01-p3-4",
+          "text": "What should people consider when choosing jobs?"
+        },
+        {
+          "id": "cn-old-p23-01-p3-5",
+          "text": "Is salary the main reason why people choose a certain job?"
+        },
+        {
+          "id": "cn-old-p23-01-p3-6",
+          "text": "What kind of jobs are the most popular in your country?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-02",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "想见的名人",
+      "cue": {
+        "id": "cn-old-p23-02-cue",
+        "topic": "Describe a famous person you would like to meet",
+        "points": [
+          "Who he/she is",
+          "How you knew him/her",
+          "How/where you would like to meet him/her",
+          "And explain why you would like to meet him/her"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-02-p3-1",
+          "text": "What are the advantages and disadvantages of being a famous child?"
+        },
+        {
+          "id": "cn-old-p23-02-p3-2",
+          "text": "What can today’s children do to become famous?"
+        },
+        {
+          "id": "cn-old-p23-02-p3-3",
+          "text": "What can children do with their fame?"
+        },
+        {
+          "id": "cn-old-p23-02-p3-4",
+          "text": "Do people become famous because of their talent?"
+        },
+        {
+          "id": "cn-old-p23-02-p3-5",
+          "text": "Is it easy to become famous in your country?"
+        },
+        {
+          "id": "cn-old-p23-02-p3-6",
+          "text": "Do you want to be a famous person?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-03",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "禁用手机的场合",
+      "cue": {
+        "id": "cn-old-p23-03-cue",
+        "topic": "Describe an occasion when you were not allowed to use your mobile phone",
+        "points": [
+          "When it was",
+          "Where it was",
+          "Why you were not allowed to use your mobile phone",
+          "And how you felt about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-03-p3-1",
+          "text": "How do young and old people use mobile phones differently?"
+        },
+        {
+          "id": "cn-old-p23-03-p3-2",
+          "text": "What positive and negative impact do mobile phones have on friendship?"
+        },
+        {
+          "id": "cn-old-p23-03-p3-3",
+          "text": "Is it a waste of time to take pictures with mobile phones?"
+        },
+        {
+          "id": "cn-old-p23-03-p3-4",
+          "text": "Do you think it is necessary to have laws on the use of mobile phones?"
+        },
+        {
+          "id": "cn-old-p23-03-p3-5",
+          "text": "What are examples of good and poor phone manners?"
+        },
+        {
+          "id": "cn-old-p23-03-p3-6",
+          "text": "How does the internet benefit people?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-04",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "给别人建议",
+      "cue": {
+        "id": "cn-old-p23-04-cue",
+        "topic": "Describe a time when you gave advice to others",
+        "points": [
+          "When it was",
+          "To whom you gave the advice",
+          "What the advice was",
+          "And explain why you gave the advice"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-04-p3-1",
+          "text": "Should people prepare before giving advice?"
+        },
+        {
+          "id": "cn-old-p23-04-p3-2",
+          "text": "Is it good to ask advice from strangers online?"
+        },
+        {
+          "id": "cn-old-p23-04-p3-3",
+          "text": "What are the personalities of people whose job is to give advice to others?"
+        },
+        {
+          "id": "cn-old-p23-04-p3-4",
+          "text": "What are the problems if you ask too many people for advice?"
+        },
+        {
+          "id": "cn-old-p23-04-p3-5",
+          "text": "Why do some people think it is better to ask for advice from friends than from parents?"
+        },
+        {
+          "id": "cn-old-p23-04-p3-6",
+          "text": "When would old people ask young people for advice?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-05",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "想拥有的科技产品",
+      "cue": {
+        "id": "cn-old-p23-05-cue",
+        "topic": "Describe a piece of technology (not a phone) that you would like to own",
+        "points": [
+          "What it is",
+          "How much it costs",
+          "How you knew it",
+          "And explain why you would like to own it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-05-p3-1",
+          "text": "What are the differences between the technology of the past and that of today?"
+        },
+        {
+          "id": "cn-old-p23-05-p3-2",
+          "text": "What technology do young people like to use?"
+        },
+        {
+          "id": "cn-old-p23-05-p3-3",
+          "text": "What are the differences between online and face-to-face communication?"
+        },
+        {
+          "id": "cn-old-p23-05-p3-4",
+          "text": "Do you think technology has changed the way people communicate?"
+        },
+        {
+          "id": "cn-old-p23-05-p3-5",
+          "text": "What negative effects does technology have on people’s relationships?"
+        },
+        {
+          "id": "cn-old-p23-05-p3-6",
+          "text": "What are the differences between making friends in real life and online?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-06",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "擅长做计划的人",
+      "cue": {
+        "id": "cn-old-p23-06-cue",
+        "topic": "Describe a person who makes plans a lot and is good at planning",
+        "points": [
+          "Who he/she is",
+          "How you knew him/her",
+          "What plans he/she makes",
+          "And explain how you feel about this person"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-06-p3-1",
+          "text": "Do you think it’s important to plan ahead?"
+        },
+        {
+          "id": "cn-old-p23-06-p3-2",
+          "text": "What activities do we need to plan ahead?"
+        },
+        {
+          "id": "cn-old-p23-06-p3-3",
+          "text": "Do you think children should plan their future careers?"
+        },
+        {
+          "id": "cn-old-p23-06-p3-4",
+          "text": "Should children ask their teachers or parents for advice when making plans?"
+        },
+        {
+          "id": "cn-old-p23-06-p3-5",
+          "text": "Is making study plans popular among young people?"
+        },
+        {
+          "id": "cn-old-p23-06-p3-6",
+          "text": "Do you think choosing a college major is closely related to a person’s future career?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-07",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "喜欢画画的孩子",
+      "cue": {
+        "id": "cn-old-p23-07-cue",
+        "topic": "Describe a child who loves drawing/painting",
+        "points": [
+          "Who he/she is",
+          "How/when you knew him/her",
+          "How often he/she draws/paints",
+          "And explain why you think he/she loves drawing/painting"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-07-p3-1",
+          "text": "What is the right age for a child to learn drawing?"
+        },
+        {
+          "id": "cn-old-p23-07-p3-2",
+          "text": "Why do most children draw more often than adults do?"
+        },
+        {
+          "id": "cn-old-p23-07-p3-3",
+          "text": "Why do some people visit galleries or museums instead of viewing artworks online?"
+        },
+        {
+          "id": "cn-old-p23-07-p3-4",
+          "text": "Do you think galleries and museums should be free of charge?"
+        },
+        {
+          "id": "cn-old-p23-07-p3-5",
+          "text": "How do artworks inspire people?"
+        },
+        {
+          "id": "cn-old-p23-07-p3-6",
+          "text": "What are the differences between reading a book and visiting a museum?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-08",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "App/程序",
+      "cue": {
+        "id": "cn-old-p23-08-cue",
+        "topic": "Describe a program or app on your computer or phone",
+        "points": [
+          "What it is",
+          "How often you use it",
+          "When/how you use it",
+          "When/how you found it",
+          "And explain how you feel about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-08-p3-1",
+          "text": "What are the differences between old and young people when using apps?"
+        },
+        {
+          "id": "cn-old-p23-08-p3-2",
+          "text": "Why do some people not like using apps?"
+        },
+        {
+          "id": "cn-old-p23-08-p3-3",
+          "text": "What apps are popular in your country? Why?"
+        },
+        {
+          "id": "cn-old-p23-08-p3-4",
+          "text": "Should parents limit their children’s use of computer programs and computer games? Why and how?"
+        },
+        {
+          "id": "cn-old-p23-08-p3-5",
+          "text": "Do you think young people are more and more reliant on these programs?"
+        },
+        {
+          "id": "cn-old-p23-08-p3-6",
+          "text": "What do you think about some countries banning children from using social media?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-09",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "微笑的场合",
+      "cue": {
+        "id": "cn-old-p23-09-cue",
+        "topic": "Describe an occasion when many people were smiling",
+        "points": [
+          "When it happened",
+          "Who you were with",
+          "What happened",
+          "And explain why most people were smiling"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-09-p3-1",
+          "text": "Do you think people who like to smile are more friendly?"
+        },
+        {
+          "id": "cn-old-p23-09-p3-2",
+          "text": "Why do most people smile in photographs?"
+        },
+        {
+          "id": "cn-old-p23-09-p3-3",
+          "text": "Do women smile more than men? Why?"
+        },
+        {
+          "id": "cn-old-p23-09-p3-4",
+          "text": "Do people smile more when they are younger or older?"
+        },
+        {
+          "id": "cn-old-p23-09-p3-5",
+          "text": "Is smiling important in your culture?"
+        },
+        {
+          "id": "cn-old-p23-09-p3-6",
+          "text": "Are there any occasions when people need to pretend to smile?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-10",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "为家人骄傲",
+      "cue": {
+        "id": "cn-old-p23-10-cue",
+        "topic": "Describe a time when you felt proud of a family member",
+        "points": [
+          "When it happened",
+          "Who the person is",
+          "What the person did",
+          "And explain why you felt proud of him/her"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-10-p3-1",
+          "text": "When would parents feel proud of their children?"
+        },
+        {
+          "id": "cn-old-p23-10-p3-2",
+          "text": "Should parents reward children? Why and how?"
+        },
+        {
+          "id": "cn-old-p23-10-p3-3",
+          "text": "Is it good to reward children too often? Why?"
+        },
+        {
+          "id": "cn-old-p23-10-p3-4",
+          "text": "On what occasions would adults be proud of themselves?"
+        },
+        {
+          "id": "cn-old-p23-10-p3-5",
+          "text": "Do rewards help a child become better?"
+        },
+        {
+          "id": "cn-old-p23-10-p3-6",
+          "text": "What do you think about children working hard just for grades?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-11",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "对家庭重要的东西",
+      "cue": {
+        "id": "cn-old-p23-11-cue",
+        "topic": "Describe something important that has been kept in your family for a long time",
+        "points": [
+          "What it is",
+          "When your family had it",
+          "How your family got it",
+          "And explain why it is important to your family"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-11-p3-1",
+          "text": "What things do families keep for a long time?"
+        },
+        {
+          "id": "cn-old-p23-11-p3-2",
+          "text": "What’s the difference between things valued by people in the past and today?"
+        },
+        {
+          "id": "cn-old-p23-11-p3-3",
+          "text": "What kinds of things are kept in museums?"
+        },
+        {
+          "id": "cn-old-p23-11-p3-4",
+          "text": "What’s the influence of technology on museums?"
+        },
+        {
+          "id": "cn-old-p23-11-p3-5",
+          "text": "What are the benefits of technology for learning history?"
+        },
+        {
+          "id": "cn-old-p23-11-p3-6",
+          "text": "Why do people visit museums?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-12",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "自行车/摩托车/汽车旅行",
+      "cue": {
+        "id": "cn-old-p23-12-cue",
+        "topic": "Describe a bicycle/motorcycle/car trip you would like to go",
+        "points": [
+          "Who you would like to go with",
+          "Where you would like to go",
+          "When you would like to go",
+          "And explain why you would like to go by bicycle/motorcycle/car"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-12-p3-1",
+          "text": "Which form of vehicle is more popular in your country, bikes, cars or motorcycles?"
+        },
+        {
+          "id": "cn-old-p23-12-p3-2",
+          "text": "Do you think air pollution comes mostly from mobile vehicles?"
+        },
+        {
+          "id": "cn-old-p23-12-p3-3",
+          "text": "Do you think people need to change the way of transportation drastically to protect the environment?"
+        },
+        {
+          "id": "cn-old-p23-12-p3-4",
+          "text": "How are the transportation systems in urban areas and rural areas different?"
+        },
+        {
+          "id": "cn-old-p23-12-p3-5",
+          "text": "Why do more people own and drive private vehicles now?"
+        },
+        {
+          "id": "cn-old-p23-12-p3-6",
+          "text": "What do you think of the future of electric cars?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-13",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "机智解决问题的人",
+      "cue": {
+        "id": "cn-old-p23-13-cue",
+        "topic": "Describe a person who solved a problem in a smart way",
+        "points": [
+          "Who this person is",
+          "What the problem was",
+          "How he/she solved it",
+          "And explain why you think he/she did it in a smart way"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-13-p3-1",
+          "text": "Do you think children are born smart or they learn to become smart?"
+        },
+        {
+          "id": "cn-old-p23-13-p3-2",
+          "text": "How do children become smart at school?"
+        },
+        {
+          "id": "cn-old-p23-13-p3-3",
+          "text": "Why are some people well-rounded and others only good at one thing?"
+        },
+        {
+          "id": "cn-old-p23-13-p3-4",
+          "text": "Why does modern society need talents of all kinds?"
+        },
+        {
+          "id": "cn-old-p23-13-p3-5",
+          "text": "Do you think smart children are happier than other children?"
+        },
+        {
+          "id": "cn-old-p23-13-p3-6",
+          "text": "Is it important for schools to identify and develop each student’s talents?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-14",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "朋友自学",
+      "cue": {
+        "id": "cn-old-p23-14-cue",
+        "topic": "Describe one of your friends who learned something without a teacher",
+        "points": [
+          "Who he/she is",
+          "What he/she learned",
+          "Why he/she learned this",
+          "And explain whether it would be easier to learn from a teacher"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-14-p3-1",
+          "text": "Is it necessary to keep learning after graduating from school?"
+        },
+        {
+          "id": "cn-old-p23-14-p3-2",
+          "text": "Should teachers make learning in their classes fun?"
+        },
+        {
+          "id": "cn-old-p23-14-p3-3",
+          "text": "Do you think there are too many subjects for students to learn?"
+        },
+        {
+          "id": "cn-old-p23-14-p3-4",
+          "text": "Is it better to focus on a few subjects or to learn many subjects?"
+        },
+        {
+          "id": "cn-old-p23-14-p3-5",
+          "text": "Do you think enterprises should provide training for their employees?"
+        },
+        {
+          "id": "cn-old-p23-14-p3-6",
+          "text": "Do you think it is good for older adults to continue learning?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-15",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "不享受的音乐活动",
+      "cue": {
+        "id": "cn-old-p23-15-cue",
+        "topic": "Describe an event you attended in which you didn’t enjoy the music played",
+        "points": [
+          "What it was",
+          "Who you went with",
+          "Why you decided to go there",
+          "And explain why you didn’t enjoy it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-15-p3-1",
+          "text": "What kind of music events do people like today?"
+        },
+        {
+          "id": "cn-old-p23-15-p3-2",
+          "text": "Do you think children should receive some musical education?"
+        },
+        {
+          "id": "cn-old-p23-15-p3-3",
+          "text": "What are the differences between old and young people’s music preferences?"
+        },
+        {
+          "id": "cn-old-p23-15-p3-4",
+          "text": "What kind of music events are there in your country?"
+        },
+        {
+          "id": "cn-old-p23-15-p3-5",
+          "text": "Why do many people like listening to music while doing sports?"
+        },
+        {
+          "id": "cn-old-p23-15-p3-6",
+          "text": "What are the differences between listening to music at home and at a live concert?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-16",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "近期看过且享受的电影",
+      "cue": {
+        "id": "cn-old-p23-16-cue",
+        "topic": "Describe a movie you watched and enjoyed recently",
+        "points": [
+          "When and where you watched it",
+          "Who you watched it with",
+          "What it was about",
+          "And explain why you watched this movie"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-16-p3-1",
+          "text": "What kinds of movies do you think are successful in your country?"
+        },
+        {
+          "id": "cn-old-p23-16-p3-2",
+          "text": "What are the factors that make a successful movie?"
+        },
+        {
+          "id": "cn-old-p23-16-p3-3",
+          "text": "Do Chinese people prefer to watch domestic movies or foreign movies?"
+        },
+        {
+          "id": "cn-old-p23-16-p3-4",
+          "text": "Do you think only well-known directors can create the best movies?"
+        },
+        {
+          "id": "cn-old-p23-16-p3-5",
+          "text": "Do you think successful movies should have well-known actors or actresses in leading roles?"
+        },
+        {
+          "id": "cn-old-p23-16-p3-6",
+          "text": "Why do people prefer to watch movies in the cinema?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-17",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "有趣的建筑",
+      "cue": {
+        "id": "cn-old-p23-17-cue",
+        "topic": "Describe an interesting building",
+        "points": [
+          "Where it is",
+          "What it looks like",
+          "What function it has",
+          "And explain why you think it is interesting"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-17-p3-1",
+          "text": "What types of buildings are popular in your country?"
+        },
+        {
+          "id": "cn-old-p23-17-p3-2",
+          "text": "Is it worth spending a lot of money on the exterior appearance of a building?"
+        },
+        {
+          "id": "cn-old-p23-17-p3-3",
+          "text": "Is it more important for a building to look good on the outside or on the inside?"
+        },
+        {
+          "id": "cn-old-p23-17-p3-4",
+          "text": "Why do people like to visit historical sites?"
+        },
+        {
+          "id": "cn-old-p23-17-p3-5",
+          "text": "Do you think it’s reasonable to charge an entry fee for visiting interesting buildings?"
+        },
+        {
+          "id": "cn-old-p23-17-p3-6",
+          "text": "Is it better to live in a new building or an old one?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-18",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "发挥想象力",
+      "cue": {
+        "id": "cn-old-p23-18-cue",
+        "topic": "Describe a time you needed to use your imagination",
+        "points": [
+          "When it was",
+          "Why you needed to use imagination",
+          "How difficult or easy it was",
+          "And explain how you felt about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-18-p3-1",
+          "text": "Do you think adults can have lots of imagination?"
+        },
+        {
+          "id": "cn-old-p23-18-p3-2",
+          "text": "Do you think imagination is essential for scientists?"
+        },
+        {
+          "id": "cn-old-p23-18-p3-3",
+          "text": "What kinds of jobs need imagination?"
+        },
+        {
+          "id": "cn-old-p23-18-p3-4",
+          "text": "What subjects are helpful for children's imagination?"
+        },
+        {
+          "id": "cn-old-p23-18-p3-5",
+          "text": "What games help develop children's imagination?"
+        },
+        {
+          "id": "cn-old-p23-18-p3-6",
+          "text": "How important is imagination to children?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-19",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "乐于助人的人",
+      "cue": {
+        "id": "cn-old-p23-19-cue",
+        "topic": "Describe a person who often helps others",
+        "points": [
+          "Who this person is",
+          "How often he/she helps others",
+          "How/why he/she helps others",
+          "And how you feel about this person"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-19-p3-1",
+          "text": "What can children do to help their parents?"
+        },
+        {
+          "id": "cn-old-p23-19-p3-2",
+          "text": "Should children help their parents with household chores?"
+        },
+        {
+          "id": "cn-old-p23-19-p3-3",
+          "text": "What kind of help do people need when looking for a new job?"
+        },
+        {
+          "id": "cn-old-p23-19-p3-4",
+          "text": "Who should people ask for help, colleagues or family members?"
+        },
+        {
+          "id": "cn-old-p23-19-p3-5",
+          "text": "Do you think schools should teach children to do household chores?"
+        },
+        {
+          "id": "cn-old-p23-19-p3-6",
+          "text": "Why are employees reluctant to ask their managers for help?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-20",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "花费超过预期的物品",
+      "cue": {
+        "id": "cn-old-p23-20-cue",
+        "topic": "Describe an item on which you spent more than expected",
+        "points": [
+          "What it is",
+          "How much you spent on it",
+          "Why you bought it",
+          "And explain why you think you spent more than expected"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-20-p3-1",
+          "text": "Do you often buy more than you expected?"
+        },
+        {
+          "id": "cn-old-p23-20-p3-2",
+          "text": "What do you think young people spend most of their money on?"
+        },
+        {
+          "id": "cn-old-p23-20-p3-3",
+          "text": "Do you think it is important to save money? Why?"
+        },
+        {
+          "id": "cn-old-p23-20-p3-4",
+          "text": "Do people buy things they don’t need?"
+        },
+        {
+          "id": "cn-old-p23-20-p3-5",
+          "text": "Do you think it is the rich people’s responsibility to donate money to people in need?"
+        },
+        {
+          "id": "cn-old-p23-20-p3-6",
+          "text": "What kind of things are people happy to pay a high price for?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-21",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "鼓励别人做不愿做的事",
+      "cue": {
+        "id": "cn-old-p23-21-cue",
+        "topic": "Describe a time when you encouraged someone to do something that he/she didn't want to do",
+        "points": [
+          "Who he or she is",
+          "What you encouraged him/her to do",
+          "How he/she reacted",
+          "And explain why you encouraged him/her to do it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-21-p3-1",
+          "text": "How can leaders encourage their employees?"
+        },
+        {
+          "id": "cn-old-p23-21-p3-2",
+          "text": "When should parents encourage their children?"
+        },
+        {
+          "id": "cn-old-p23-21-p3-3",
+          "text": "What kind of encouragement should parents give?"
+        },
+        {
+          "id": "cn-old-p23-21-p3-4",
+          "text": "Do you think some people are better than others at persuading?"
+        },
+        {
+          "id": "cn-old-p23-21-p3-5",
+          "text": "Should children do everything their parents ask them to do?"
+        },
+        {
+          "id": "cn-old-p23-21-p3-6",
+          "text": "How can employers encourage their staff?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-22",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "想从事的短期海外工作",
+      "cue": {
+        "id": "cn-old-p23-22-cue",
+        "topic": "Describe a short-term job you want to have in a foreign country",
+        "points": [
+          "Where it is",
+          "How you know of it",
+          "What the job is",
+          "And explain why you want to do it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-22-p3-1",
+          "text": "What short-term jobs do young people do in other countries?"
+        },
+        {
+          "id": "cn-old-p23-22-p3-2",
+          "text": "What challenges do young people face when working abroad?"
+        },
+        {
+          "id": "cn-old-p23-22-p3-3",
+          "text": "What are the benefits of working for an international company?"
+        },
+        {
+          "id": "cn-old-p23-22-p3-4",
+          "text": "What personal skills are required to work in an international company?"
+        },
+        {
+          "id": "cn-old-p23-22-p3-5",
+          "text": "What kind of work can young people do in foreign countries?"
+        },
+        {
+          "id": "cn-old-p23-22-p3-6",
+          "text": "Why are some people unwilling to work in other countries?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-23",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "爱护自然之人",
+      "cue": {
+        "id": "cn-old-p23-23-cue",
+        "topic": "Describe a person who likes to look after the natural world",
+        "points": [
+          "Who this person is",
+          "What he or she does",
+          "How he or she does it",
+          "How often he or she does it",
+          "And explain how you feel about this person"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-23-p3-1",
+          "text": "Do you think parents should teach their children how to protect the environment?"
+        },
+        {
+          "id": "cn-old-p23-23-p3-2",
+          "text": "What laws about the environment are effective in your country?"
+        },
+        {
+          "id": "cn-old-p23-23-p3-3",
+          "text": "Which do you think people prefer, rewards or punishment, when it comes to government intervention in environmental protection?"
+        },
+        {
+          "id": "cn-old-p23-23-p3-4",
+          "text": "Is it easy for children in cities to get close to the natural world?"
+        },
+        {
+          "id": "cn-old-p23-23-p3-5",
+          "text": "What can people do to protect the natural world?"
+        },
+        {
+          "id": "cn-old-p23-23-p3-6",
+          "text": "Is it important to teach students environmental protection at school?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-24",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "商店",
+      "cue": {
+        "id": "cn-old-p23-24-cue",
+        "topic": "Describe a shop/store you enjoy visiting",
+        "points": [
+          "What the shop’s name is",
+          "Where it is",
+          "How often you visit it",
+          "And explain why you like to visit it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-24-p3-1",
+          "text": "Do people in your country go to the shopping mall frequently?"
+        },
+        {
+          "id": "cn-old-p23-24-p3-2",
+          "text": "How have people’s shopping habits changed in recent decades?"
+        },
+        {
+          "id": "cn-old-p23-24-p3-3",
+          "text": "Do you think shops and shopping malls will disappear in the future?"
+        },
+        {
+          "id": "cn-old-p23-24-p3-4",
+          "text": "What are the differences between shopping in street markets and big shopping malls?"
+        },
+        {
+          "id": "cn-old-p23-24-p3-5",
+          "text": "What are the differences in the shopping habits of different age groups?"
+        },
+        {
+          "id": "cn-old-p23-24-p3-6",
+          "text": "What are the differences between shopping online and in-store?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-25",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "去过且喜欢的城市",
+      "cue": {
+        "id": "cn-old-p23-25-cue",
+        "topic": "Describe a city you enjoyed visiting",
+        "points": [
+          "Where it is",
+          "When you visited it",
+          "How long you stayed there",
+          "What you did there",
+          "And explain why you enjoyed visiting it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-25-p3-1",
+          "text": "What kinds of facilities do big cities have?"
+        },
+        {
+          "id": "cn-old-p23-25-p3-2",
+          "text": "Do you think modern cities are suitable for young people or old people?"
+        },
+        {
+          "id": "cn-old-p23-25-p3-3",
+          "text": "Before you travel to a city, what factors would you consider?"
+        },
+        {
+          "id": "cn-old-p23-25-p3-4",
+          "text": "What are the disadvantages of living in a very famous city?"
+        },
+        {
+          "id": "cn-old-p23-25-p3-5",
+          "text": "Do you prefer to visit well-developed cities or cities with a long history?"
+        },
+        {
+          "id": "cn-old-p23-25-p3-6",
+          "text": "For those who live in cities, is it because they want to or have to?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-26",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "安静的地方",
+      "cue": {
+        "id": "cn-old-p23-26-cue",
+        "topic": "Describe a quiet place you like to go",
+        "points": [
+          "Where it is",
+          "How you knew it",
+          "How often you go there",
+          "What you do there",
+          "And explain how you feel about the place"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-26-p3-1",
+          "text": "Is it easy to find quiet places in your country? Why?"
+        },
+        {
+          "id": "cn-old-p23-26-p3-2",
+          "text": "How do people spend their leisure time in your country?"
+        },
+        {
+          "id": "cn-old-p23-26-p3-3",
+          "text": "How does technology affect the way people spend their leisure time?"
+        },
+        {
+          "id": "cn-old-p23-26-p3-4",
+          "text": "Do you think only old people have time for leisure?"
+        },
+        {
+          "id": "cn-old-p23-26-p3-5",
+          "text": "Why do old people prefer to live in quiet places?"
+        },
+        {
+          "id": "cn-old-p23-26-p3-6",
+          "text": "Why are there more noises made at home now than in the past?"
+        }
+      ]
+    },
+    {
+      "id": "cn-old-p23-27",
+      "region": "二、大陆地区老题沿用",
+      "type": "part23",
+      "title": "喜欢的电视/网络节目",
+      "cue": {
+        "id": "cn-old-p23-27-cue",
+        "topic": "Describe a TV or online program you like to watch",
+        "points": [
+          "What it is",
+          "What it is about",
+          "Who you watch it with",
+          "And explain why you like to watch it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "cn-old-p23-27-p3-1",
+          "text": "What programs do people like to watch in your country?"
+        },
+        {
+          "id": "cn-old-p23-27-p3-2",
+          "text": "Do people in your country like to watch foreign TV programs?"
+        },
+        {
+          "id": "cn-old-p23-27-p3-3",
+          "text": "What's the benefit of letting kids watch animal videos than visiting zoos?"
+        },
+        {
+          "id": "cn-old-p23-27-p3-4",
+          "text": "Do teachers play videos in class in your country?"
+        },
+        {
+          "id": "cn-old-p23-27-p3-5",
+          "text": "Do you think watching talk shows is a waste of time?"
+        },
+        {
+          "id": "cn-old-p23-27-p3-6",
+          "text": "Do you think we can acquire knowledge from watching TV programs?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-01",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Dream and ambition",
+      "questions": [
+        {
+          "id": "intl-new-p1-01-q1",
+          "text": "What was your childhood dream?"
+        },
+        {
+          "id": "intl-new-p1-01-q2",
+          "text": "Are you the kind of person who sticks to dreams?"
+        },
+        {
+          "id": "intl-new-p1-01-q3",
+          "text": "What is your dream job?"
+        },
+        {
+          "id": "intl-new-p1-01-q4",
+          "text": "Do you think you are an ambitious person?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-02",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "History",
+      "questions": [
+        {
+          "id": "intl-new-p1-02-q1",
+          "text": "Have you ever been to historical museums?"
+        },
+        {
+          "id": "intl-new-p1-02-q2",
+          "text": "Do you like history?"
+        },
+        {
+          "id": "intl-new-p1-02-q3",
+          "text": "When was the last time you read about history?"
+        },
+        {
+          "id": "intl-new-p1-02-q4",
+          "text": "Did you like history when you were young?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-03",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Films/cinemas",
+      "questions": [
+        {
+          "id": "intl-new-p1-03-q1",
+          "text": "What films do you like?"
+        },
+        {
+          "id": "intl-new-p1-03-q2",
+          "text": "Did you often watch films when you were a child?"
+        },
+        {
+          "id": "intl-new-p1-03-q3",
+          "text": "Did you ever go to the cinema alone as a child?"
+        },
+        {
+          "id": "intl-new-p1-03-q4",
+          "text": "Do you often go to the cinema with your friends?"
+        },
+        {
+          "id": "intl-new-p1-03-q5",
+          "text": "Do you think going to the cinema is a good way to spend time with friends?"
+        },
+        {
+          "id": "intl-new-p1-03-q6",
+          "text": "How often do you watch films?"
+        },
+        {
+          "id": "intl-new-p1-03-q7",
+          "text": "Do you prefer to watch films at home or in the cinema?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-04",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Old buildings",
+      "questions": [
+        {
+          "id": "intl-new-p1-04-q1",
+          "text": "Have you ever seen old buildings in the city？ Do you think we should preserve old buildings in cities？ Do you prefer living in an old building or a modern house？ Are there any old buildings you want to see in the future? Why?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-05",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Evening time",
+      "questions": [
+        {
+          "id": "intl-new-p1-05-q1",
+          "text": "Do you like the morning or evening?"
+        },
+        {
+          "id": "intl-new-p1-05-q2",
+          "text": "What do you usually do in the evening？ What did you do in the evening when you were little? Why?"
+        },
+        {
+          "id": "intl-new-p1-05-q3",
+          "text": "Are there any differences between what you do in the evening now and what you did in the past?"
+        },
+        {
+          "id": "intl-new-p1-05-q4",
+          "text": "Do you spend your evenings doing the same things on both weekends and weekdays? Why?"
+        },
+        {
+          "id": "intl-new-p1-05-q5",
+          "text": "What do you hate doing in the evening?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-06",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Morning routines",
+      "questions": [
+        {
+          "id": "intl-new-p1-06-q1",
+          "text": "What do you do right after getting up in the morning?"
+        },
+        {
+          "id": "intl-new-p1-06-q2",
+          "text": "Is breakfast important?"
+        },
+        {
+          "id": "intl-new-p1-06-q3",
+          "text": "What is your morning routine?"
+        },
+        {
+          "id": "intl-new-p1-06-q4",
+          "text": "Do you like to get up early in the morning?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-07",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Sports programs",
+      "questions": [
+        {
+          "id": "intl-new-p1-07-q1",
+          "text": "Do you like watching sports programs on TV?"
+        },
+        {
+          "id": "intl-new-p1-07-q2",
+          "text": "Do you like to watch live sports games?"
+        },
+        {
+          "id": "intl-new-p1-07-q3",
+          "text": "Who do you like to watch sports games with?"
+        },
+        {
+          "id": "intl-new-p1-07-q4",
+          "text": "What kinds of games do you expect to watch in the future?"
+        },
+        {
+          "id": "intl-new-p1-07-q5",
+          "text": "Do you prefer to watch sports games alone or with a group of friends?"
+        },
+        {
+          "id": "intl-new-p1-07-q6",
+          "text": "Have you ever watched a sports game in a stadium?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p1-08",
+      "region": "三、非大陆地区新题",
+      "type": "part1",
+      "title": "Art",
+      "questions": [
+        {
+          "id": "intl-new-p1-08-q1",
+          "text": "Do you like art?"
+        },
+        {
+          "id": "intl-new-p1-08-q2",
+          "text": "Do you like visiting art galleries?"
+        },
+        {
+          "id": "intl-new-p1-08-q3",
+          "text": "Do you want to be an artist?"
+        },
+        {
+          "id": "intl-new-p1-08-q4",
+          "text": "Do you like modern art or traditional art?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-01",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "想有空时去旅游的地方",
+      "cue": {
+        "id": "intl-new-p23-01-cue",
+        "topic": "Describe a place you would like to visit in your free time",
+        "points": [
+          "Where it is",
+          "What you will do there",
+          "How long you will stay there",
+          "And explain why you would like to visit it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-01-p3-1",
+          "text": "Why do you think some people choose not to travel abroad?"
+        },
+        {
+          "id": "intl-new-p23-01-p3-2",
+          "text": "Do you think a gap period in life is important?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-02",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "收到特殊蛋糕",
+      "cue": {
+        "id": "intl-new-p23-02-cue",
+        "topic": "Describe a special cake you received from others",
+        "points": [
+          "When it happened",
+          "Where it happened",
+          "Who you got the cake from",
+          "And explain why it’s a special cake"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-02-p3-1",
+          "text": "What are the differences between special food in China and other countries?"
+        },
+        {
+          "id": "intl-new-p23-02-p3-2",
+          "text": "Is there any food in your country that is eaten at special times or on special occasions?"
+        },
+        {
+          "id": "intl-new-p23-02-p3-3",
+          "text": "Why are some people willing to spend a lot of money on meals on special days?"
+        },
+        {
+          "id": "intl-new-p23-02-p3-4",
+          "text": "Do you think it’s good to communicate when eating with your family?"
+        },
+        {
+          "id": "intl-new-p23-02-p3-5",
+          "text": "In your country, do people nowadays cook at home as frequently as people did in the past?"
+        },
+        {
+          "id": "intl-new-p23-02-p3-6",
+          "text": "What do you think of people using their mobile phones during a meal?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-03",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "在成功公司工作的人",
+      "cue": {
+        "id": "intl-new-p23-03-cue",
+        "topic": "Describe a person who works in a successful company",
+        "points": [
+          "Who he/she is",
+          "What he/she does in the company",
+          "What business the company does",
+          "And explain why you think it is a successful company"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-03-p3-1",
+          "text": "Do you think governments should provide financial support to companies?"
+        },
+        {
+          "id": "intl-new-p23-03-p3-2",
+          "text": "Do you think companies should donate money to help society?"
+        },
+        {
+          "id": "intl-new-p23-03-p3-3",
+          "text": "Do you think customer satisfaction is important for a company?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-04",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "语言学习",
+      "cue": {
+        "id": "intl-new-p23-04-cue",
+        "topic": "Describe a thing you did to learn another language",
+        "points": [
+          "What language you learned",
+          "What you did",
+          "How it helped you learn the language",
+          "And how you felt about it"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-04-p3-1",
+          "text": "What difficulties do people face when learning a language?"
+        },
+        {
+          "id": "intl-new-p23-04-p3-2",
+          "text": "Do you think language learning is important? Why?"
+        },
+        {
+          "id": "intl-new-p23-04-p3-3",
+          "text": "Which is better, to study a language alone or to study it in a group? Why?"
+        },
+        {
+          "id": "intl-new-p23-04-p3-4",
+          "text": "What's the best way to learn a language?"
+        },
+        {
+          "id": "intl-new-p23-04-p3-5",
+          "text": "What are the advantages and disadvantages of learning a language?"
+        },
+        {
+          "id": "intl-new-p23-04-p3-6",
+          "text": "Some people think that technology has made it unnecessary to learn languages. What do you think?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-05",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "重要河流/湖泊",
+      "cue": {
+        "id": "intl-new-p23-05-cue",
+        "topic": "Describe an important river/lake in your country",
+        "points": [
+          "Where it is located",
+          "How big/long it is",
+          "What it looks like",
+          "And explain why it is important"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-05-p3-1",
+          "text": "Are rivers and lakes important to a country?"
+        },
+        {
+          "id": "intl-new-p23-05-p3-2",
+          "text": "What are the popular water sports in your country?"
+        },
+        {
+          "id": "intl-new-p23-05-p3-3",
+          "text": "Are rivers and lakes good for transport? Why?"
+        },
+        {
+          "id": "intl-new-p23-05-p3-4",
+          "text": "How do rivers and lakes affect local tourism?"
+        },
+        {
+          "id": "intl-new-p23-05-p3-5",
+          "text": "Do you think rivers and lakes attract tourists?"
+        },
+        {
+          "id": "intl-new-p23-05-p3-6",
+          "text": "How can rivers and lakes benefit local people?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-06",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "花费甚少的外出日",
+      "cue": {
+        "id": "intl-new-p23-06-cue",
+        "topic": "Describe a special day out that cost you little money/didn’t cost you much",
+        "points": [
+          "When the day was",
+          "Where you went",
+          "How much you spent",
+          "And explain how you feel about the day"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-06-p3-1",
+          "text": "Do people like to spend their leisure time out in your country?"
+        },
+        {
+          "id": "intl-new-p23-06-p3-2",
+          "text": "How do people spend their leisure time in your country?"
+        },
+        {
+          "id": "intl-new-p23-06-p3-3",
+          "text": "How does technology affect the way people spend their leisure time?"
+        },
+        {
+          "id": "intl-new-p23-06-p3-4",
+          "text": "Do you think only old people have time for leisure?"
+        },
+        {
+          "id": "intl-new-p23-06-p3-5",
+          "text": "Why do people like to have days off?"
+        },
+        {
+          "id": "intl-new-p23-06-p3-6",
+          "text": "Going out to have holidays is tiring. Why do people still want to do it?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-07",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "组织快乐活动",
+      "cue": {
+        "id": "intl-new-p23-07-cue",
+        "topic": "Describe a time when you organized a happy event successfully",
+        "points": [
+          "What the event was",
+          "How you prepared for it",
+          "Who helped you to organize it",
+          "And explain why you think it was a successful event"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-07-p3-1",
+          "text": "How can parents help children to be organized?"
+        },
+        {
+          "id": "intl-new-p23-07-p3-2",
+          "text": "On what occasions do people need to be organized?"
+        },
+        {
+          "id": "intl-new-p23-07-p3-3",
+          "text": "Does everything need to be well prepared?"
+        },
+        {
+          "id": "intl-new-p23-07-p3-4",
+          "text": "Do people need others’ help when organizing things?"
+        },
+        {
+          "id": "intl-new-p23-07-p3-5",
+          "text": "How would you feel when you were not well prepared for something?"
+        },
+        {
+          "id": "intl-new-p23-07-p3-6",
+          "text": "Do you prefer to prepare and organize an activity or just take part in an activity?"
+        }
+      ]
+    },
+    {
+      "id": "intl-new-p23-08",
+      "region": "三、非大陆地区新题",
+      "type": "part23",
+      "title": "交通拥堵",
+      "cue": {
+        "id": "intl-new-p23-08-cue",
+        "topic": "Describe a time when you were stuck in a traffic jam for a very long time",
+        "points": [
+          "When it happened",
+          "Where you were stuck",
+          "What you did while waiting",
+          "And explain how you felt in the traffic jam"
+        ]
+      },
+      "p3_questions": [
+        {
+          "id": "intl-new-p23-08-p3-1",
+          "text": "How can we solve the traffic jam problem?"
+        },
+        {
+          "id": "intl-new-p23-08-p3-2",
+          "text": "Do you think developing public transport can solve traffic jam problems?"
+        },
+        {
+          "id": "intl-new-p23-08-p3-3",
+          "text": "Do you think the high ways will help reduce traffic jams?"
+        },
+        {
+          "id": "intl-new-p23-08-p3-4",
+          "text": "What are good ways to manage traffic?"
+        },
+        {
+          "id": "intl-new-p23-08-p3-5",
+          "text": "Do you like to use public transport?"
+        },
+        {
+          "id": "intl-new-p23-08-p3-6",
+          "text": "Would you rather be in a car or a bus in a traffic jam?"
+        }
+      ]
+    }
+  ]
+}

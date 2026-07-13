@@ -1,0 +1,11 @@
+rules_version = '2';
+
+// 貼到 Firebase 主控台 → Firestore Database → 規則（Rules）分頁，取代預設內容並發布。
+// 規則：只有登入的使用者本人，才能讀寫自己 users/{uid}/answers/* 底下的資料。
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/answers/{answerId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}

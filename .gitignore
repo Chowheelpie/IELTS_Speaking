@@ -1,0 +1,3 @@
+tools/.venv/
+tools/raw_extract.json
+.DS_Store
